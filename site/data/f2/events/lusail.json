@@ -3,11 +3,11 @@
   "slug": "lusail",
   "name": "Lusail",
   "fia_url": "https://www.fia.com/documents/championships/formula-2-championship-44/season/season-2026-2072/event/Lusail",
-  "doc_count": 35,
+  "doc_count": 39,
   "first_published": "2026-11-26T11:01",
-  "last_published": "2026-11-28T18:27",
+  "last_published": "2026-11-28T21:05",
   "first_local": "2026-11-26T13:01",
-  "last_local": "2026-11-28T20:27",
+  "last_local": "2026-11-28T23:05",
   "utc_offset_min": 180,
   "tz_source": "pdf",
   "sessions": [
@@ -42,15 +42,114 @@
    "lon": 51.4542
   },
   "counts": {
-   "stewards": 18,
-   "results": 6,
-   "technical": 3,
+   "results": 8,
+   "technical": 4,
+   "stewards": 19,
    "race_director": 4,
    "admin": 4
   }
  },
  "season": "Season 2026",
  "documents": [
+  {
+   "num": 39,
+   "title": "Doc 39 - F2 Race 2 (Feature) - provisional grid",
+   "subject": "F2 Race 2 (Feature) - provisional grid",
+   "category": "results",
+   "url": "https://www.fia.com/system/files/decision-document/2026_lusail_event_-_f2_race_2_feature_-_provisional_grid.pdf",
+   "published": "2026-11-28T21:05",
+   "recalled": false,
+   "cars": [],
+   "published_local": "2026-11-28T23:05"
+  },
+  {
+   "num": 38,
+   "title": "Doc 38 - F2 Race 1 (Sprint) - final classification",
+   "subject": "F2 Race 1 (Sprint) - final classification",
+   "category": "results",
+   "url": "https://www.fia.com/system/files/decision-document/2026_lusail_event_-_f2_race_1_sprint_-_final_classification.pdf",
+   "published": "2026-11-28T21:04",
+   "recalled": false,
+   "cars": [],
+   "published_local": "2026-11-28T23:04"
+  },
+  {
+   "num": 37,
+   "title": "Doc 37 - Technical Report 3",
+   "subject": "Technical Report 3",
+   "category": "technical",
+   "url": "https://www.fia.com/system/files/decision-document/2026_lusail_event_-_technical_report_3.pdf",
+   "published": "2026-11-28T20:59",
+   "recalled": false,
+   "cars": [],
+   "published_local": "2026-11-28T22:59"
+  },
+  {
+   "num": 36,
+   "title": "Doc 36 - INFRINGEMENT - Race 1 - track limit violations",
+   "subject": "INFRINGEMENT - Race 1 - track limit violations",
+   "category": "stewards",
+   "url": "https://www.fia.com/system/files/decision-document/2026_lusail_event_-_infringement_-_race_1_-_track_limit_violations.pdf",
+   "published": "2026-11-28T18:58",
+   "recalled": false,
+   "cars": [],
+   "type": "Infringement",
+   "details": {
+    "session": "Race 1",
+    "fact": "The cars below did not use the track at the turns detailed below. Incident       Lap",
+    "decision": "Deletion of the lap times shown in accordance with Article 12.4.1.e of the FIA International Sporting Code.",
+    "reason": "The Stewards received timing information from the Race Director. The cars left the track. The penalty was applied in accordance with Article 12.4.1.e of the FIA International Sporting Code as advised by the item 17.2 of the Race Director’s Competition Notes. LUSAIL EVENT 26 TO 29 NOVEMBER 2026",
+    "from": "The Stewards",
+    "infringement": "Breach of Appendix L, Chapter IV, Article 2c of the FIA International Sporting Code and Article 27.3 of the FIA F2 Sporting Regulations.",
+    "table_rows": {
+     "7": 2,
+     "20": 2,
+     "23": 3,
+     "3": 1,
+     "11": 1,
+     "22": 1,
+     "21": 1
+    },
+    "drivers": [
+     {
+      "car": 7,
+      "name": "Dino Beganovic"
+     },
+     {
+      "car": 20,
+      "name": "Emerson Fittipaldi"
+     },
+     {
+      "car": 23,
+      "name": "Rafael Villagomez"
+     },
+     {
+      "car": 3,
+      "name": "Ritomo Miyata"
+     },
+     {
+      "car": 11,
+      "name": "Nicola Lacorte"
+     },
+     {
+      "car": 22,
+      "name": "Ugo Ugochukwu"
+     },
+     {
+      "car": 21,
+      "name": "Nicolas Pino"
+     }
+    ],
+    "refs": [
+     36
+    ],
+    "tags": [
+     "Lap time deleted"
+    ],
+    "outcome": "deleted"
+   },
+   "published_local": "2026-11-28T20:58"
+  },
   {
    "num": 35,
    "title": "Doc 35 - INFRINGEMENT - Car 21 - out of position at SCL1",
