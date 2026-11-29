@@ -3207,6 +3207,302 @@
   {
    "event": "Lusail",
    "event_slug": "lusail",
+   "num": 50,
+   "title": "Doc 50 - INFRINGEMENT - F2 Race 2 - T16 lap cancellations",
+   "subject": "INFRINGEMENT - F2 Race 2 - T16 lap cancellations",
+   "category": "stewards",
+   "url": "https://www.fia.com/system/files/decision-document/2026_lusail_event_-_infringement_-_f2_race_2_-_t16_lap_cancellations.pdf",
+   "published": "2026-11-29T17:48",
+   "recalled": false,
+   "cars": [],
+   "type": "Infringement",
+   "details": {
+    "session": "Race 2",
+    "fact": "The cars below did not use the track at Turn 16.",
+    "decision": "Deletion of the lap times shown in accordance with Article 12.4.1.e of the FIA International Sporting Code - lap and next lap.",
+    "reason": "The Stewards received timing information from the Race Director. The cars left the track. The penalty was applied in accordance with Article 12.4.1.e of the FIA International Sporting Code as advised by the item 17.2 of the Race Director’s Competition Notes.",
+    "from": "The Stewards",
+    "infringement": "Breach of Appendix L, Chapter IV, Article 2c of the FIA International Sporting Code and Article 27.3 of the FIA F2 Sporting Regulations.",
+    "table_rows": {
+     "16": 1,
+     "21": 1
+    },
+    "drivers": [
+     {
+      "car": 16,
+      "name": "Kush Maini"
+     },
+     {
+      "car": 21,
+      "name": "Nicolas Pino"
+     }
+    ],
+    "refs": [
+     50
+    ],
+    "tags": [
+     "Lap time deleted"
+    ],
+    "outcome": "deleted"
+   },
+   "published_local": "2026-11-29T19:48"
+  },
+  {
+   "event": "Lusail",
+   "event_slug": "lusail",
+   "num": 49,
+   "title": "Doc 49 - INFRINGEMENT - F2 Race 2 track limit violations",
+   "subject": "INFRINGEMENT - F2 Race 2 track limit violations",
+   "category": "stewards",
+   "url": "https://www.fia.com/system/files/decision-document/2026_lusail_event_-_infringement_-_f2_race_2_track_limit_violations.pdf",
+   "published": "2026-11-29T17:46",
+   "recalled": false,
+   "cars": [],
+   "type": "Infringement",
+   "details": {
+    "session": "Race 2",
+    "fact": "The cars below did not use the track at the turns detailed below. Incident        Lap",
+    "decision": "Deletion of the lap times shown in accordance with Article 12.4.1.e of the FIA International Sporting Code.",
+    "reason": "The Stewards received timing information from the Race Director. The cars left the track. The penalty was applied in accordance with Article 12.4.1.e of the FIA International Sporting Code as advised by the item 17.2 of the Race Director’s Competition Notes.",
+    "from": "The Stewards",
+    "infringement": "Breach of Appendix L, Chapter IV, Article 2c of the FIA International Sporting Code and Article 27.3 of the FIA F2 Sporting Regulations. LUSAIL EVENT 26 TO 29 NOVEMBER 2026",
+    "table_rows": {
+     "23": 2,
+     "14": 2,
+     "1": 2,
+     "4": 2,
+     "25": 2,
+     "21": 2,
+     "17": 1,
+     "2": 3,
+     "8": 2,
+     "16": 1,
+     "11": 1
+    },
+    "drivers": [
+     {
+      "car": 23,
+      "name": "Rafael Villagomez"
+     },
+     {
+      "car": 14,
+      "name": "Martinius Stenshorne"
+     },
+     {
+      "car": 1,
+      "name": "Freddie Slater"
+     },
+     {
+      "car": 4,
+      "name": "Roman Bilinski"
+     },
+     {
+      "car": 25,
+      "name": "John Bennett"
+     },
+     {
+      "car": 21,
+      "name": "Nicolas Pino"
+     },
+     {
+      "car": 17,
+      "name": "Tasanapol Inthraphuvasak"
+     },
+     {
+      "car": 2,
+      "name": "Joshua Durksen"
+     },
+     {
+      "car": 8,
+      "name": "Sebastian Montoya"
+     },
+     {
+      "car": 16,
+      "name": "Kush Maini"
+     },
+     {
+      "car": 11,
+      "name": "Nicola Lacorte"
+     }
+    ],
+    "refs": [
+     49
+    ],
+    "tags": [
+     "Lap time deleted"
+    ],
+    "outcome": "deleted"
+   },
+   "published_local": "2026-11-29T19:46"
+  },
+  {
+   "event": "Lusail",
+   "event_slug": "lusail",
+   "num": 48,
+   "title": "Doc 48 - INFRINGEMENT - Car 25 - moving under braking",
+   "subject": "INFRINGEMENT - Car 25 - moving under braking",
+   "category": "stewards",
+   "url": "https://www.fia.com/system/files/decision-document/2026_lusail_event_-_infringement_-_car_25_-_moving_under_braking.pdf",
+   "published": "2026-11-29T17:36",
+   "recalled": false,
+   "cars": [
+    25
+   ],
+   "type": "Infringement",
+   "details": {
+    "no_driver": "25 - John Bennett",
+    "competitor": "Trident Motorsport",
+    "time": "16:22",
+    "session": "Race 2",
+    "fact": "Car 25 (Bennett) was ahead of Car 1 (Slater) and moved under braking on the approach to Turn 1.",
+    "infringement": "Breach of Appendix L Chapter IV, Article 2 (b) of the FIA International Sporting Code.",
+    "decision": "Five seconds (5) time penalty in accordance with Article 39.3 (a) of the FIA F2 Sporting Regulations. In addition, 1 point is to be added to the driver’s record. Total for the 2026 season = 1 point.",
+    "reason": "The Stewards examined video evidence. Having considered the matter extensively, the Stewards determined that on the approach to Turn 1, Car 25 was ahead of Car 1 and moved under braking. More than one move to defend the position was made, and the driver of Car 25 is penalised accordingly.",
+    "from": "The Stewards",
+    "drivers": [
+     {
+      "car": 25,
+      "name": "John Bennett"
+     }
+    ],
+    "refs": [
+     48
+    ],
+    "tags": [
+     "5s time penalty",
+     "1 penalty point"
+    ],
+    "outcome": "penalty",
+    "penalty_points": 1
+   },
+   "published_local": "2026-11-29T19:36"
+  },
+  {
+   "event": "Lusail",
+   "event_slug": "lusail",
+   "num": 47,
+   "title": "Doc 47 - INFRINGEMENT - Car 22 - forcing another car off track",
+   "subject": "INFRINGEMENT - Car 22 - forcing another car off track",
+   "category": "stewards",
+   "url": "https://www.fia.com/system/files/decision-document/2026_lusail_event_-_infringement_-_car_22_-_forcing_another_car_off_track.pdf",
+   "published": "2026-11-29T17:33",
+   "recalled": false,
+   "cars": [
+    22
+   ],
+   "type": "Infringement",
+   "details": {
+    "no_driver": "22 - Ugo Ugochukwu",
+    "competitor": "Van Amersfoort Racing",
+    "time": "15:58",
+    "session": "Race 2",
+    "fact": "Car 22 (Ugochukwu) forced Car 8 (Montoya) off track at Turn 6.",
+    "infringement": "Breach of Appendix L Chapter IV, Article 2 (b) of the FIA International Sporting Code.",
+    "decision": "Ten seconds (10) time penalty in accordance with Article 39.3 (b) of the FIA F2 Sporting Regulations. In addition, 2 points to be added to the driver’s record. Total for the 2026 season = 2 points.",
+    "reason": "The Stewards examined video evidence. Having considered the matter extensively, the Stewards determined that Car 22 was approaching Turn 6, with Car 8 on the outside. Car 8 was ahead and entitled to racing room as per the F2/F3 Driving Standard Guidelines. Car 22 forced Car 8 off track and is penalised accordingly.",
+    "from": "The Stewards",
+    "drivers": [
+     {
+      "car": 22,
+      "name": "Ugo Ugochukwu"
+     }
+    ],
+    "refs": [
+     47
+    ],
+    "tags": [
+     "10s time penalty",
+     "2 penalty points"
+    ],
+    "outcome": "penalty",
+    "penalty_points": 2
+   },
+   "published_local": "2026-11-29T19:33"
+  },
+  {
+   "event": "Lusail",
+   "event_slug": "lusail",
+   "num": 46,
+   "title": "Doc 46 - INFRINGEMENT - Car 1 - mandatory pit stop violation",
+   "subject": "INFRINGEMENT - Car 1 - mandatory pit stop violation",
+   "category": "stewards",
+   "url": "https://www.fia.com/system/files/decision-document/2026_lusail_event_-_infringement_-_car_1_-_mandatory_pit_stop_violation.pdf",
+   "published": "2026-11-29T17:21",
+   "recalled": false,
+   "cars": [
+    1
+   ],
+   "type": "Infringement",
+   "details": {
+    "no_driver": "1 - Freddie Slater",
+    "competitor": "Invicta Racing",
+    "time": "16:29",
+    "session": "Race 2",
+    "fact": "Car 1 (Slater) performed his mandatory pit stop on the final lap of the race.",
+    "infringement": "Breach of Article 38.9 of the FIA Formula 2 Sporting Regulations.",
+    "decision": "Car 1 was given a Stop-and-Go penalty which, since it could not be served during the race, was converted to a 30 second time penalty in the final classification in accordance with Article 39.3.",
+    "reason": "The Stewards summoned (Document 43) and heard the team representative, and examined timing, GPS, and video evidence. Following a red flag during the race, the race became a timed race and the full scheduled race distance of 32 laps was not completed; the race ended on lap 31. Car 1 (Slater), the race leader, entered the pit lane on lap 30 and crossed the Line in the pit lane before reaching its pit stop position. As the race leader, Car 1 crossing the Line triggered the start of the last lap, and Car 1 then carried out its mandatory pit stop on that lap. Article 38.9 of the FIA Formula 2 Sporting Regulations provides that, unless the race is suspended and cannot be resumed, the mandatory pit stop cannot be carried out on the last lap of the race. As the race was resumed, that exception did not apply, and the pit stop could not satisfy the mandatory pit stop requirement. The team representative explained that the team had miscalculated, believing that the pit stop would be carried out on the penultimate lap, and admitted the error. Having considered the matter extensively, the Stewards determined that Car 1 did not perform its mandatory pit stop as required by the regulations. The Stewards therefore imposed a Stop and Go Penalty which, as it could not be served during the race, is converted to a 30 second time penalty in accordance with Article 39.3 d).",
+    "from": "The Stewards",
+    "drivers": [
+     {
+      "car": 1,
+      "name": "Freddie Slater"
+     }
+    ],
+    "refs": [
+     43,
+     46
+    ],
+    "tags": [
+     "Stop & go",
+     "Time penalty"
+    ],
+    "outcome": "penalty"
+   },
+   "related": [
+    43
+   ],
+   "published_local": "2026-11-29T19:21"
+  },
+  {
+   "event": "Lusail",
+   "event_slug": "lusail",
+   "num": 45,
+   "title": "Doc 45 - INFRINGEMENT - Invicta Racing - protective equipment - recon lap",
+   "subject": "INFRINGEMENT - Invicta Racing - protective equipment - recon lap",
+   "category": "stewards",
+   "url": "https://www.fia.com/system/files/decision-document/2026_lusail_event_-_infringement_-_invicta_racing_-_protective_equipment_-_recon_lap.pdf",
+   "published": "2026-11-29T17:20",
+   "recalled": false,
+   "cars": [],
+   "type": "Infringement",
+   "details": {
+    "competitor": "Invicta Racing",
+    "time": "14:48",
+    "session": "Race 2",
+    "fact": "On the Reconnaissance Laps, for Car 1 and Car 2, one team member failed to wear protective equipment (not pit crew).",
+    "infringement": "Breach of Article 28.11 of the FIA Formula 2 Sporting Regulations and Article 12.2.1.h of the FIA ISC.",
+    "decision": "A total fine of 1000 Euros to be paid by the Competitor, being a fine of 500 Euros for the breaches involving Car 1 and Car 2. In accordance with Article 12.8.1 of the ISC, fines shall be paid within forty‐eight hours of their notification by means of bank transfer to the FIA.",
+    "reason": "The Stewards summoned (Document 42) and heard the team representative. They examined video evidence. Having considered the matter extensively, the Stewards determined that on the Reconnaissance Lap, whilst Car 1 and Car 2 had the engine running, a member of operational team personnel for Invicta Racing was not wearing any protective equipment when he collected the wheels that had been removed by pit crew. He collected the tyres before Car 1 and Car 2 had been released. This had potential safety implications. The team is penalised accordingly.",
+    "from": "The Stewards",
+    "refs": [
+     42,
+     45
+    ],
+    "tags": [
+     "Fine"
+    ],
+    "outcome": "penalty",
+    "fine_eur": 1000
+   },
+   "related": [
+    42
+   ],
+   "published_local": "2026-11-29T19:20"
+  },
+  {
+   "event": "Lusail",
+   "event_slug": "lusail",
    "num": 36,
    "title": "Doc 36 - INFRINGEMENT - Race 1 - track limit violations",
    "subject": "INFRINGEMENT - Race 1 - track limit violations",

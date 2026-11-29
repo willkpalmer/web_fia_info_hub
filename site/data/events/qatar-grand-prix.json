@@ -3,11 +3,11 @@
   "slug": "qatar-grand-prix",
   "name": "Qatar Grand Prix",
   "fia_url": "https://www.fia.com/documents/championships/fia-formula-one-world-championship-14/season/season-2026-2072/event/Qatar%20Grand%20Prix",
-  "doc_count": 41,
+  "doc_count": 51,
   "first_published": "2026-11-25T14:31",
-  "last_published": "2026-11-29T13:07",
+  "last_published": "2026-11-29T20:45",
   "first_local": "2026-11-25T16:31",
-  "last_local": "2026-11-29T15:07",
+  "last_local": "2026-11-29T22:45",
   "utc_offset_min": 180,
   "tz_source": "pdf",
   "sessions": [
@@ -58,15 +58,248 @@
    "lon": 51.4542
   },
   "counts": {
-   "race_director": 12,
-   "results": 6,
-   "technical": 8,
-   "stewards": 13,
+   "results": 10,
+   "technical": 10,
+   "stewards": 16,
+   "race_director": 13,
    "admin": 2
   }
  },
  "season": "Season 2026",
  "documents": [
+  {
+   "num": 51,
+   "title": "Doc 51 - Championship Points",
+   "subject": "Championship Points",
+   "category": "results",
+   "url": "https://www.fia.com/system/files/decision-document/2026_qatar_grand_prix_-_championship_points.pdf",
+   "published": "2026-11-29T20:45",
+   "recalled": false,
+   "cars": [],
+   "published_local": "2026-11-29T22:45"
+  },
+  {
+   "num": 50,
+   "title": "Doc 50 - Final Race Classification",
+   "subject": "Final Race Classification",
+   "category": "results",
+   "url": "https://www.fia.com/system/files/decision-document/2026_qatar_grand_prix_-_final_race_classification.pdf",
+   "published": "2026-11-29T20:40",
+   "recalled": false,
+   "cars": [],
+   "published_local": "2026-11-29T22:40"
+  },
+  {
+   "num": 49,
+   "title": "Doc 49 - Race Scrutineering",
+   "subject": "Race Scrutineering",
+   "category": "technical",
+   "url": "https://www.fia.com/system/files/decision-document/2026_qatar_grand_prix_-_race_scrutineering.pdf",
+   "published": "2026-11-29T20:17",
+   "recalled": false,
+   "cars": [],
+   "published_local": "2026-11-29T22:17"
+  },
+  {
+   "num": 48,
+   "title": "Doc 48 - Infringement - Car 18 - Unsafe act",
+   "subject": "Infringement - Car 18 - Unsafe act",
+   "category": "stewards",
+   "url": "https://www.fia.com/system/files/decision-document/2026_qatar_grand_prix_-_infringement_-_car_18_-_unsafe_act.pdf",
+   "published": "2026-11-29T19:47",
+   "recalled": false,
+   "cars": [
+    18
+   ],
+   "type": "Infringement",
+   "details": {
+    "no_driver": "18 - Lance Stroll",
+    "competitor": "Aston Martin Aramco F1 Team",
+    "time": "19:16",
+    "session": "Race",
+    "fact": "Car 18 was starting to leave the pit box whilst the car jack was still in place.",
+    "infringement": "Breach of Article 12.2.1.h of the FIA International Sporting Code.",
+    "decision": "The competitor (Aston Martin Aramco F1 Team) is fined €30,000, €20,000 of which is suspended for a period of 12 months subject to there being no further breach of this Article by the Competitor.",
+    "reason": "The Stewards heard from the team representative and reviewed video evidence. The team representative stated that the right rear wheel gun malfunctioned causing the pit stop process to revert to “manual”, which meant that the release of the car was determined by the pit stop controller. The car was signalled to be released whilst the jack was still in place. The driver noticed this and stopped the car approximately 1 metre later, allowing the jack to be removed. This incident could have resulted in an injury to a pit crew member and therefore a significant penalty is warranted.",
+    "from": "The Stewards",
+    "drivers": [
+     {
+      "car": 18,
+      "name": "Lance Stroll"
+     }
+    ],
+    "refs": [
+     45,
+     48
+    ],
+    "tags": [
+     "Suspended",
+     "Fine"
+    ],
+    "outcome": "penalty",
+    "fine_eur": 30000
+   },
+   "related": [
+    45
+   ],
+   "published_local": "2026-11-29T21:47"
+  },
+  {
+   "num": 47,
+   "title": "Doc 47 - Infringement - Race Deleted Lap Times",
+   "subject": "Infringement - Race Deleted Lap Times",
+   "category": "stewards",
+   "url": "https://www.fia.com/system/files/decision-document/2026_qatar_grand_prix_-_infringement_-_race_deleted_lap_times.pdf",
+   "published": "2026-11-29T18:56",
+   "recalled": false,
+   "cars": [],
+   "type": "Infringement",
+   "details": {
+    "session": "Race",
+    "fact": "The F1 Cars below did not use the track at turns 4, 5, 10, 13, 14 and 15.",
+    "infringement": "Breach of Appendix L Chapter IV Article 2 c) of the FIA International Sporting Code and Article B1.8.6 of the FIA F1 Regulations.",
+    "decision": "Deletion of the lap times shown in accordance with Article 12.4.1.e of the FIA International Sporting Code.",
+    "from": "The Stewards",
+    "table_rows": {
+     "5": 1,
+     "14": 1,
+     "6": 3,
+     "18": 2,
+     "81": 1,
+     "23": 1,
+     "10": 1,
+     "77": 2,
+     "63": 1,
+     "51": 1
+    },
+    "drivers": [
+     {
+      "car": 5,
+      "name": "Gabriel Bortoleto"
+     },
+     {
+      "car": 14,
+      "name": "Fernando Alonso"
+     },
+     {
+      "car": 6,
+      "name": "Isack Hadjar"
+     },
+     {
+      "car": 18,
+      "name": "Lance Stroll"
+     },
+     {
+      "car": 81,
+      "name": "Oscar Piastri"
+     },
+     {
+      "car": 23,
+      "name": "Alexander Albon"
+     },
+     {
+      "car": 10,
+      "name": "Pierre Gasly"
+     },
+     {
+      "car": 77,
+      "name": "Valtteri Bottas"
+     },
+     {
+      "car": 63,
+      "name": "George Russell"
+     },
+     {
+      "car": 51,
+      "name": "Rafael Camara"
+     }
+    ],
+    "refs": [
+     47
+    ],
+    "tags": [
+     "Lap time deleted"
+    ],
+    "outcome": "deleted"
+   },
+   "published_local": "2026-11-29T20:56"
+  },
+  {
+   "num": 46,
+   "title": "Doc 46 - Provisional Race Classification",
+   "subject": "Provisional Race Classification",
+   "category": "results",
+   "url": "https://www.fia.com/system/files/decision-document/2026_qatar_grand_prix_-_provisional_race_classification.pdf",
+   "published": "2026-11-29T18:43",
+   "recalled": false,
+   "cars": [],
+   "published_local": "2026-11-29T20:43"
+  },
+  {
+   "num": 45,
+   "title": "Doc 45 - Summons - Car 18 - Alleged unsafe act",
+   "subject": "Summons - Car 18 - Alleged unsafe act",
+   "category": "stewards",
+   "url": "https://www.fia.com/system/files/decision-document/2026_qatar_grand_prix_-_summons_-_car_18_-_alleged_unsafe_act.pdf",
+   "published": "2026-11-29T18:28",
+   "recalled": false,
+   "cars": [
+    18
+   ],
+   "type": "Summons",
+   "details": {
+    "no_driver": "18 - Lance Stroll",
+    "reason": "Alleged breach of Article 12.2.1.h of the FIA International Sporting Code – Team personnel and equipment in an unsafe situation in the pit lane at 19:16.",
+    "from": "The Stewards",
+    "competitor": "Aston Martin Aramco F1 Team",
+    "drivers": [
+     {
+      "car": 18,
+      "name": "Lance Stroll"
+     }
+    ],
+    "refs": [
+     45
+    ]
+   },
+   "related": [
+    48
+   ],
+   "published_local": "2026-11-29T20:28"
+  },
+  {
+   "num": 44,
+   "title": "Doc 44 - Final Starting Grid",
+   "subject": "Final Starting Grid",
+   "category": "results",
+   "url": "https://www.fia.com/system/files/decision-document/2026_qatar_grand_prix_-_final_starting_grid.pdf",
+   "published": "2026-11-29T16:00",
+   "recalled": false,
+   "cars": [],
+   "published_local": "2026-11-29T18:00"
+  },
+  {
+   "num": 43,
+   "title": "Doc 43 - Parts and Parameters been replaced and or changed during Parc Ferme",
+   "subject": "Parts and Parameters been replaced and or changed during Parc Ferme",
+   "category": "technical",
+   "url": "https://www.fia.com/system/files/decision-document/2026_qatar_grand_prix_-_parts_and_parameters_been_replaced_and_or_changed_during_parc_ferme.pdf",
+   "published": "2026-11-29T14:54",
+   "recalled": false,
+   "cars": [],
+   "published_local": "2026-11-29T16:54"
+  },
+  {
+   "num": 42,
+   "title": "Doc 42 - Race Director's Competition Notes V3",
+   "subject": "Race Director's Competition Notes V3",
+   "category": "race_director",
+   "url": "https://www.fia.com/system/files/decision-document/2026_qatar_grand_prix_-_race_directors_competition_notes_v3.pdf",
+   "published": "2026-11-29T14:21",
+   "recalled": false,
+   "cars": [],
+   "published_local": "2026-11-29T16:21"
+  },
   {
    "num": 41,
    "title": "Doc 41 - Post-Race Procedure",
@@ -853,6 +1086,7 @@
    "published": "2026-11-27T13:23",
    "recalled": false,
    "cars": [],
+   "superseded_by": 42,
    "related": [
     35
    ],
@@ -944,7 +1178,7 @@
    "published": "2026-11-26T19:06",
    "recalled": false,
    "cars": [],
-   "superseded_by": 14,
+   "superseded_by": 42,
    "published_local": "2026-11-26T21:06"
   },
   {

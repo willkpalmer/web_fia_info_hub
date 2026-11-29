@@ -741,11 +741,11 @@
    "slug": "lusail",
    "name": "Lusail",
    "fia_url": "https://www.fia.com/documents/championships/formula-2-championship-44/season/season-2026-2072/event/Lusail",
-   "doc_count": 40,
+   "doc_count": 53,
    "first_published": "2026-11-26T11:01",
-   "last_published": "2026-11-29T12:01",
+   "last_published": "2026-11-29T18:11",
    "first_local": "2026-11-26T13:01",
-   "last_local": "2026-11-29T14:01",
+   "last_local": "2026-11-29T20:11",
    "utc_offset_min": 180,
    "tz_source": "pdf",
    "sessions": [
@@ -772,6 +772,14 @@
      "end_utc": "2026-11-28T17:13Z",
      "inferred": true,
      "source": "results"
+    },
+    {
+     "name": "Feature Race",
+     "classified_local": "2026-11-29T16:57",
+     "start_utc": "2026-11-29T13:57Z",
+     "end_utc": "2026-11-29T13:57Z",
+     "inferred": true,
+     "source": "results"
     }
    ],
    "location": {
@@ -780,9 +788,9 @@
     "lon": 51.4542
    },
    "counts": {
-    "results": 9,
-    "technical": 4,
-    "stewards": 19,
+    "results": 13,
+    "stewards": 27,
+    "technical": 5,
     "race_director": 4,
     "admin": 4
    },
