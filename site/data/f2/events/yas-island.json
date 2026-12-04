@@ -3,13 +3,13 @@
   "slug": "yas-island",
   "name": "Yas Island",
   "fia_url": "https://www.fia.com/documents/championships/formula-2-championship-44/season/season-2026-2072/event/Yas%20Island",
-  "doc_count": 8,
+  "doc_count": 20,
   "first_published": "2026-12-03T07:16",
-  "last_published": "2026-12-03T15:02",
+  "last_published": "2026-12-04T13:42",
   "first_local": "2026-12-03T10:16",
-  "last_local": "2026-12-03T18:02",
+  "last_local": "2026-12-04T16:42",
   "utc_offset_min": 240,
-  "tz_source": "name",
+  "tz_source": "pdf",
   "sessions": [
    {
     "name": "Practice",
@@ -50,13 +50,584 @@
    "lon": 54.6031
   },
   "counts": {
+   "stewards": 9,
+   "results": 2,
+   "race_director": 4,
    "admin": 4,
-   "technical": 1,
-   "race_director": 3
+   "technical": 1
   }
  },
  "season": "Season 2026",
  "documents": [
+  {
+   "num": 20,
+   "title": "Doc 20 - INFRINGEMENT - V2 - F2 Qualifying track limit violations",
+   "subject": "INFRINGEMENT - V2 - F2 Qualifying track limit violations",
+   "category": "stewards",
+   "url": "https://www.fia.com/system/files/decision-document/2026_yas_marina_event_-_infringement_-_v2_-_f2_qualifying_track_limit_violations.pdf",
+   "published": "2026-12-04T13:42",
+   "recalled": false,
+   "cars": [],
+   "type": "Infringement",
+   "details": {
+    "session": "Qualifying",
+    "fact": "Failure to negotiate the turns listed below using the track.",
+    "decision": "Deletion of the lap times shown in accordance with Article 12.4.1.e of the FIA International Sporting Code and Article 31.5 of the FIA Formula 2 Sporting Regulations.",
+    "reason": "The Stewards received timing information from the Race Director. The cars failed to negotiate the turns above using the track. The penalty was applied in accordance with Article 12.4.1.e of the FIA International Sporting Code as advised by the Race Director Competition Notes item 17.2. YAS MARINA EVENT 3 TO 6 DECEMBER 2026",
+    "from": "The Stewards",
+    "infringement": "Breach of Appendix L, Chapter IV, Article 2c and Article 27.3 of the FIA F2 Sporting Regulations.",
+    "table_rows": {
+     "23": 1,
+     "1": 1,
+     "24": 1,
+     "20": 1,
+     "21": 2,
+     "15": 1,
+     "8": 1,
+     "11": 2,
+     "2": 1,
+     "7": 1,
+     "12": 1
+    },
+    "drivers": [
+     {
+      "car": 23,
+      "name": "Rafael Villagomez"
+     },
+     {
+      "car": 1,
+      "name": "Freddie Slater"
+     },
+     {
+      "car": 24,
+      "name": "Laurens Van Hoepen"
+     },
+     {
+      "car": 20,
+      "name": "Emerson Fittipaldi"
+     },
+     {
+      "car": 21,
+      "name": "Nicolas Pino"
+     },
+     {
+      "car": 15,
+      "name": "Alexander Dunne"
+     },
+     {
+      "car": 8,
+      "name": "Sebastian Montoya"
+     },
+     {
+      "car": 11,
+      "name": "Nicola Lacorte"
+     },
+     {
+      "car": 2,
+      "name": "Joshua Durksen"
+     },
+     {
+      "car": 7,
+      "name": "Dino Beganovic"
+     },
+     {
+      "car": 12,
+      "name": "Mari Boya"
+     }
+    ],
+    "refs": [
+     18,
+     20
+    ],
+    "tags": [
+     "Lap time deleted"
+    ],
+    "outcome": "deleted"
+   },
+   "related": [
+    18
+   ],
+   "published_local": "2026-12-04T16:42"
+  },
+  {
+   "num": 19,
+   "title": "Doc 19 - INFRINGEMENT - Qualifying - T16 track limits cancellations",
+   "subject": "INFRINGEMENT - Qualifying - T16 track limits cancellations",
+   "category": "stewards",
+   "url": "https://www.fia.com/system/files/decision-document/2026_yas_marina_event_-_infringement_-_qualifying_-_t16_track_limits_cancellations.pdf",
+   "published": "2026-12-04T13:34",
+   "recalled": false,
+   "cars": [],
+   "type": "Infringement",
+   "details": {
+    "session": "Qualifying",
+    "fact": "The car below did not use the track at Turn 16.",
+    "decision": "Deletion of the lap time shown in accordance with Article 12.4.1.e of the FIA International Sporting Code and Article 31.5 of the FIA Formula 2 Sporting Regulations (Lap and next lap).",
+    "reason": "The Stewards received timing information from the Race Director. The car failed to negotiate the turn above using the track. The penalty was applied in accordance with Article 12.4.1.e of the FIA International Sporting Code as advised by the Race Director Competition Notes item 17.2.",
+    "from": "The Stewards",
+    "infringement": "Breach of Appendix L, Chapter IV, Article 2c and Article 27.3 of the FIA F2 Sporting Regulations.",
+    "table_rows": {
+     "16": 1
+    },
+    "drivers": [
+     {
+      "car": 16,
+      "name": "Tuukka Taponen"
+     }
+    ],
+    "refs": [
+     19
+    ],
+    "tags": [
+     "Lap time deleted"
+    ],
+    "outcome": "deleted"
+   },
+   "published_local": "2026-12-04T16:34"
+  },
+  {
+   "num": 18,
+   "title": "Doc 18 - INFRINGEMENT - Qualifying - track limit violations",
+   "subject": "INFRINGEMENT - Qualifying - track limit violations",
+   "category": "stewards",
+   "url": "https://www.fia.com/system/files/decision-document/2026_yas_marina_event_-_infringement_-_qualifying_-_track_limit_violations.pdf",
+   "published": "2026-12-04T13:23",
+   "recalled": false,
+   "cars": [],
+   "type": "Infringement",
+   "details": {
+    "session": "Qualifying",
+    "fact": "Failure to negotiate the turns listed below using the track.",
+    "decision": "Deletion of the lap times shown in accordance with Article 12.4.1.e of the FIA International Sporting Code and Article 31.5 of the FIA Formula 2 Sporting Regulations.",
+    "reason": "The Stewards received timing information from the Race Director. The cars failed to negotiate the turns above using the track. The penalty was applied in accordance with Article 12.4.1.e of the FIA International Sporting Code as advised by the Race Director Competition Notes item 17.2. YAS MARINA EVENT 3 TO 6 DECEMBER 2026",
+    "from": "The Stewards",
+    "infringement": "Breach of Appendix L, Chapter IV, Article 2c and Article 27.3 of the FIA F2 Sporting Regulations.",
+    "table_rows": {
+     "23": 1,
+     "1": 1,
+     "24": 1,
+     "20": 1,
+     "21": 2,
+     "15": 1,
+     "8": 1,
+     "11": 2,
+     "2": 1,
+     "7": 1,
+     "12": 1
+    },
+    "drivers": [
+     {
+      "car": 23,
+      "name": "Rafael Villagomez"
+     },
+     {
+      "car": 1,
+      "name": "Freddie Slater"
+     },
+     {
+      "car": 24,
+      "name": "Laurens Van Hoepen"
+     },
+     {
+      "car": 20,
+      "name": "Emerson Fittipaldi"
+     },
+     {
+      "car": 21,
+      "name": "Nicolas Pino"
+     },
+     {
+      "car": 15,
+      "name": "Alexander Dunne"
+     },
+     {
+      "car": 8,
+      "name": "Sebastian Montoya"
+     },
+     {
+      "car": 11,
+      "name": "Nicola Lacorte"
+     },
+     {
+      "car": 2,
+      "name": "Joshua Durksen"
+     },
+     {
+      "car": 7,
+      "name": "Dino Beganovic"
+     },
+     {
+      "car": 12,
+      "name": "Mari Boya"
+     }
+    ],
+    "refs": [
+     18
+    ],
+    "tags": [
+     "Lap time deleted"
+    ],
+    "outcome": "deleted"
+   },
+   "related": [
+    20
+   ],
+   "published_local": "2026-12-04T16:23"
+  },
+  {
+   "num": 17,
+   "title": "Doc 17 - DECISION - Car 20 - alleged unsafe release in Qualifying",
+   "subject": "DECISION - Car 20 - alleged unsafe release in Qualifying",
+   "category": "stewards",
+   "url": "https://www.fia.com/system/files/decision-document/2026_yas_marina_event_-_decision_-_car_20_-_alleged_unsafe_release_in_qualifying.pdf",
+   "published": "2026-12-04T13:15",
+   "recalled": false,
+   "cars": [
+    20
+   ],
+   "type": "Decision",
+   "details": {
+    "no_driver": "20 - Emerson Fittipaldi",
+    "competitor": "AIX Racing",
+    "time": "15:19",
+    "session": "Qualifying",
+    "fact": "Alleged unsafe release by Car 20 (Fittipaldi) into the path of Car 7 (Beganovic) during Qualifying.",
+    "infringement": "Breach of Article 28.12 (a) of the FIA Formula 2 Sporting Regulations.",
+    "decision": "No further action.",
+    "reason": "The Stewards examined video evidence and onboard footage. During the Qualifying session, an alleged unsafe release of Car 20 was referred to the Stewards. As is customary during Free Practice and Qualifying sessions, the Stewards deferred consideration of the matter until after the session. Having reviewed the video evidence in detail and considered the circumstances at the point of release, the Stewards determined that the release did not reach the threshold of being unsafe within the meaning of Article 28.12(a) of the FIA Formula 2 Sporting Regulations or Appendix L, Chapter IV, Article 5(b) of the International Sporting Code. Consequently, the Stewards decide to take no further action.",
+    "from": "The Stewards",
+    "drivers": [
+     {
+      "car": 20,
+      "name": "Emerson Fittipaldi"
+     }
+    ],
+    "refs": [
+     17
+    ],
+    "tags": [
+     "No further action"
+    ],
+    "outcome": "nfa"
+   },
+   "published_local": "2026-12-04T16:15"
+  },
+  {
+   "num": 16,
+   "title": "Doc 16 - DECISION - Car 5 - alleged unsafe release in Qualifying",
+   "subject": "DECISION - Car 5 - alleged unsafe release in Qualifying",
+   "category": "stewards",
+   "url": "https://www.fia.com/system/files/decision-document/2026_yas_marina_event_-_decision_-_car_5_-_alleged_unsafe_release_in_qualifying.pdf",
+   "published": "2026-12-04T13:15",
+   "recalled": false,
+   "cars": [
+    5
+   ],
+   "type": "Decision",
+   "details": {
+    "no_driver": "5 - Noel Leon",
+    "competitor": "Campos Racing",
+    "time": "15:19",
+    "session": "Qualifying",
+    "fact": "Alleged unsafe release by Car 5 (Leon) into the path of Car 16 (Taponen) during Qualifying.",
+    "infringement": "Breach of Article 28.12 (a) of the FIA Formula 2 Sporting Regulations.",
+    "decision": "No further action.",
+    "reason": "The Stewards examined video evidence and onboard footage. During the Qualifying session, an alleged unsafe release of Car 5 was referred to the Stewards. As is customary during Free Practice and Qualifying sessions, the Stewards deferred consideration of the matter until after the session. Having reviewed the video evidence in detail and considered the circumstances at the point of release, the Stewards determined that the release did not reach the threshold of being unsafe within the meaning of Article 28.12(a) of the FIA Formula 2 Sporting Regulations or Appendix L, Chapter IV, Article 5(b) of the International Sporting Code. Consequently, the Stewards decide to take no further action.",
+    "from": "The Stewards",
+    "drivers": [
+     {
+      "car": 5,
+      "name": "Noel Leon"
+     }
+    ],
+    "refs": [
+     16
+    ],
+    "tags": [
+     "No further action"
+    ],
+    "outcome": "nfa"
+   },
+   "published_local": "2026-12-04T16:15"
+  },
+  {
+   "num": 15,
+   "title": "Doc 15 - F2 qualifying - provisional classification",
+   "subject": "F2 qualifying - provisional classification",
+   "category": "results",
+   "url": "https://www.fia.com/system/files/decision-document/2026_yas_marina_event_-_f2_qualifying_-_provisional_classification.pdf",
+   "published": "2026-12-04T12:45",
+   "recalled": false,
+   "cars": [],
+   "published_local": "2026-12-04T15:45"
+  },
+  {
+   "num": 14,
+   "title": "Doc 14 - INFRINGEMENT - Practice - T16 track limit violations",
+   "subject": "INFRINGEMENT - Practice - T16 track limit violations",
+   "category": "stewards",
+   "url": "https://www.fia.com/system/files/decision-document/2026_yas_marina_event_-_infringement_-_practice_-_t16_track_limit_violations.pdf",
+   "published": "2026-12-04T09:47",
+   "recalled": false,
+   "cars": [],
+   "type": "Infringement",
+   "details": {
+    "session": "Practice",
+    "fact": "The cars below did not use the track at Turn 16.",
+    "decision": "Deletion of the lap times shown in accordance with Article 12.4.1.e of the FIA International Sporting Code and Article 31.5 of the FIA Formula 2 Sporting Regulations (Lap and next lap).",
+    "reason": "The Stewards received timing information from the Race Director. The cars failed to negotiate the turn above using the track. The penalty was applied in accordance with Article 12.4.1.e of the FIA International Sporting Code as advised by the Race Director Competition Notes item 17.2. YAS MARINA EVENT 3 TO 6 DECEMBER 2026",
+    "from": "The Stewards",
+    "infringement": "Breach of Appendix L, Chapter IV, Article 2c and Article 27.3 of the FIA F2 Sporting Regulations.",
+    "table_rows": {
+     "12": 1,
+     "5": 1,
+     "16": 1,
+     "4": 1,
+     "21": 1
+    },
+    "drivers": [
+     {
+      "car": 12,
+      "name": "Mari Boya"
+     },
+     {
+      "car": 5,
+      "name": "Noel Leon"
+     },
+     {
+      "car": 16,
+      "name": "Tuukka Taponen"
+     },
+     {
+      "car": 4,
+      "name": "Roman Bilinski"
+     },
+     {
+      "car": 21,
+      "name": "Nicolas Pino"
+     }
+    ],
+    "refs": [
+     14
+    ],
+    "tags": [
+     "Lap time deleted"
+    ],
+    "outcome": "deleted"
+   },
+   "published_local": "2026-12-04T12:47"
+  },
+  {
+   "num": 13,
+   "title": "Doc 13 - INFRINGEMENT - Practice - DWYF lap cancellations",
+   "subject": "INFRINGEMENT - Practice - DWYF lap cancellations",
+   "category": "stewards",
+   "url": "https://www.fia.com/system/files/decision-document/2026_yas_marina_event_-_infringement_-_practice_-_dwyf_lap_cancellations.pdf",
+   "published": "2026-12-04T09:39",
+   "recalled": false,
+   "cars": [],
+   "type": "Infringement",
+   "details": {
+    "session": "Practice",
+    "fact": "Lap time cancellation – times set under double waved yellow flag.",
+    "from": "The Stewards",
+    "table_rows": {
+     "16": 1,
+     "21": 1
+    },
+    "drivers": [
+     {
+      "car": 16,
+      "name": "Tuukka Taponen"
+     },
+     {
+      "car": 21,
+      "name": "Nicolas Pino"
+     }
+    ],
+    "refs": [
+     13
+    ],
+    "decision": "Lap times deleted for the cars listed.",
+    "tags": [
+     "Lap time deleted"
+    ],
+    "outcome": "deleted"
+   },
+   "published_local": "2026-12-04T12:39"
+  },
+  {
+   "num": 12,
+   "title": "Doc 12 - INFRINGEMENT - Practice - track limit violations",
+   "subject": "INFRINGEMENT - Practice - track limit violations",
+   "category": "stewards",
+   "url": "https://www.fia.com/system/files/decision-document/2026_yas_marina_event_-_infringement_-_practice_-_track_limit_violations.pdf",
+   "published": "2026-12-04T09:36",
+   "recalled": false,
+   "cars": [],
+   "type": "Infringement",
+   "details": {
+    "session": "Practice",
+    "fact": "Failure to negotiate the turns listed below using the track.",
+    "decision": "Deletion of the lap times shown in accordance with Article 12.4.1.e of the FIA International Sporting Code and Article 31.5 of the FIA Formula 2 Sporting Regulations.",
+    "reason": "The Stewards received timing information from the Race Director. The cars failed to negotiate the turns above using the track. The penalty was applied in accordance with Article 12.4.1.e of the FIA International Sporting Code as advised by the Race Director Competition Notes item 17.2.",
+    "from": "The Stewards",
+    "infringement": "Breach of Appendix L, Chapter IV, Article 2c and Article 27.3 of the FIA F2 Sporting Regulations.",
+    "table_rows": {
+     "3": 1,
+     "11": 2,
+     "4": 5,
+     "21": 6,
+     "15": 2,
+     "5": 1,
+     "25": 1,
+     "2": 1,
+     "9": 2,
+     "16": 1,
+     "23": 2,
+     "6": 1,
+     "17": 1,
+     "1": 2,
+     "8": 1,
+     "7": 1
+    },
+    "drivers": [
+     {
+      "car": 3,
+      "name": "Ritomo Miyata"
+     },
+     {
+      "car": 11,
+      "name": "Nicola Lacorte"
+     },
+     {
+      "car": 4,
+      "name": "Roman Bilinski"
+     },
+     {
+      "car": 21,
+      "name": "Nicolas Pino"
+     },
+     {
+      "car": 15,
+      "name": "Alexander Dunne"
+     },
+     {
+      "car": 5,
+      "name": "Noel Leon"
+     },
+     {
+      "car": 25,
+      "name": "John Bennett"
+     },
+     {
+      "car": 2,
+      "name": "Joshua Durksen"
+     },
+     {
+      "car": 9,
+      "name": "Gabriele Mini"
+     },
+     {
+      "car": 16,
+      "name": "Tuukka Taponen"
+     },
+     {
+      "car": 23,
+      "name": "Rafael Villagomez"
+     },
+     {
+      "car": 6,
+      "name": "Nikola Tsolov"
+     },
+     {
+      "car": 17,
+      "name": "Tasanapol Inthraphuvasak"
+     },
+     {
+      "car": 1,
+      "name": "Freddie Slater"
+     },
+     {
+      "car": 8,
+      "name": "Sebastian Montoya"
+     },
+     {
+      "car": 7,
+      "name": "Dino Beganovic"
+     }
+    ],
+    "refs": [
+     12
+    ],
+    "tags": [
+     "Lap time deleted"
+    ],
+    "outcome": "deleted"
+   },
+   "published_local": "2026-12-04T12:36"
+  },
+  {
+   "num": 11,
+   "title": "Doc 11 - INFRINGEMENT - Car 12 - pit lane speeding",
+   "subject": "INFRINGEMENT - Car 12 - pit lane speeding",
+   "category": "stewards",
+   "url": "https://www.fia.com/system/files/decision-document/2026_yas_marina_event_-_infringement_-_car_12_-_pit_lane_speeding.pdf",
+   "published": "2026-12-04T09:26",
+   "recalled": false,
+   "cars": [
+    12
+   ],
+   "type": "Infringement",
+   "details": {
+    "no_driver": "12 - Mari Boya",
+    "competitor": "PREMA Racing",
+    "time": "11:40",
+    "session": "Practice",
+    "fact": "Car 12 (Boya) was reported for Pit Lane Speeding – 62.2 km/h.",
+    "infringement": "Breach of Article 22.9 of the FIA Formula 2 Sporting Regulations.",
+    "decision": "A fine of 300 Euros to be paid by the Driver. In accordance with Article 12.8.1 of the ISC, fines shall be paid within forty‐eight hours of their notification by means of bank transfer to the FIA.",
+    "reason": "Car 12 exceeded the pit lane speed limit which is set at 60 km/h for this Event by 2.2 km/h.",
+    "from": "The Stewards",
+    "drivers": [
+     {
+      "car": 12,
+      "name": "Mari Boya"
+     }
+    ],
+    "refs": [
+     11
+    ],
+    "tags": [
+     "Fine"
+    ],
+    "outcome": "penalty",
+    "fine_eur": 300
+   },
+   "published_local": "2026-12-04T12:26"
+  },
+  {
+   "num": 10,
+   "title": "Doc 10 - F2 Practice - classification",
+   "subject": "F2 Practice - classification",
+   "category": "results",
+   "url": "https://www.fia.com/system/files/decision-document/2026_yas_marina_event_-_f2_practice_-_classification.pdf",
+   "published": "2026-12-04T09:05",
+   "recalled": false,
+   "cars": [],
+   "published_local": "2026-12-04T12:05"
+  },
+  {
+   "num": 9,
+   "title": "Doc 9 - F2 Yas Marina Competition Notes 2026 v2",
+   "subject": "F2 Yas Marina Competition Notes 2026 v2",
+   "category": "race_director",
+   "url": "https://www.fia.com/system/files/decision-document/2026_yas_marina_event_-_f2_yas_marina_competition_notes_2026_v2.pdf",
+   "published": "2026-12-04T07:22",
+   "recalled": false,
+   "cars": [],
+   "published_local": "2026-12-04T10:22"
+  },
   {
    "num": 8,
    "title": "Doc 8 - F2 Entry List - Yas Marina 2026",
@@ -99,6 +670,7 @@
    "published": "2026-12-03T12:03",
    "recalled": false,
    "cars": [],
+   "superseded_by": 9,
    "published_local": "2026-12-03T15:03"
   },
   {

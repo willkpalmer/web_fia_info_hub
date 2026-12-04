@@ -800,13 +800,13 @@
    "slug": "yas-island",
    "name": "Yas Island",
    "fia_url": "https://www.fia.com/documents/championships/formula-2-championship-44/season/season-2026-2072/event/Yas%20Island",
-   "doc_count": 8,
+   "doc_count": 20,
    "first_published": "2026-12-03T07:16",
-   "last_published": "2026-12-03T15:02",
+   "last_published": "2026-12-04T13:42",
    "first_local": "2026-12-03T10:16",
-   "last_local": "2026-12-03T18:02",
+   "last_local": "2026-12-04T16:42",
    "utc_offset_min": 240,
-   "tz_source": "name",
+   "tz_source": "pdf",
    "sessions": [
     {
      "name": "Practice",
@@ -847,9 +847,11 @@
     "lon": 54.6031
    },
    "counts": {
+    "stewards": 9,
+    "results": 2,
+    "race_director": 4,
     "admin": 4,
-    "technical": 1,
-    "race_director": 3
+    "technical": 1
    },
    "round": 14
   }
@@ -888,11 +890,11 @@
  ],
  "drivers": {
   "1": {
-   "name": "Rafael Camara",
+   "name": "Freddie Slater",
    "team": "Invicta Racing"
   },
   "2": {
-   "name": "Joshua Duerksen",
+   "name": "Joshua Durksen",
    "team": "Invicta Racing"
   },
   "3": {
@@ -900,7 +902,7 @@
    "team": "Hitech"
   },
   "4": {
-   "name": "Colton Herta",
+   "name": "Roman Bilinski",
    "team": "Hitech"
   },
   "5": {
@@ -916,7 +918,7 @@
    "team": "DAMS Lucas Oil"
   },
   "8": {
-   "name": "Roman Bilinski",
+   "name": "Sebastian Montoya",
    "team": "DAMS Lucas Oil"
   },
   "9": {
@@ -928,7 +930,7 @@
    "team": "MP Motorsport"
   },
   "11": {
-   "name": "Sebastian Montoya",
+   "name": "Nicola Lacorte",
    "team": "PREMA Racing"
   },
   "12": {
@@ -944,7 +946,7 @@
    "team": "Rodin Motorsport"
   },
   "16": {
-   "name": "Kush Maini",
+   "name": "Tuukka Taponen",
    "team": "ART Grand Prix"
   },
   "17": {
@@ -956,7 +958,7 @@
    "team": "AIX Racing"
   },
   "21": {
-   "name": "Cian Shields",
+   "name": "Nicolas Pino",
    "team": "AIX Racing"
   },
   "22": {

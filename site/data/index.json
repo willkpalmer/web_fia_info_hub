@@ -1485,11 +1485,11 @@
    "slug": "abu-dhabi-grand-prix",
    "name": "Abu Dhabi Grand Prix",
    "fia_url": "https://www.fia.com/documents/championships/fia-formula-one-world-championship-14/season/season-2026-2072/event/Abu%20Dhabi%20Grand%20Prix",
-   "doc_count": 9,
+   "doc_count": 17,
    "first_published": "2026-12-02T11:01",
-   "last_published": "2026-12-03T16:30",
+   "last_published": "2026-12-04T13:05",
    "first_local": "2026-12-02T14:01",
-   "last_local": "2026-12-03T19:30",
+   "last_local": "2026-12-04T16:05",
    "utc_offset_min": 240,
    "tz_source": "name",
    "sessions": [
@@ -1540,9 +1540,11 @@
     "lon": 54.6031
    },
    "counts": {
-    "technical": 3,
-    "race_director": 4,
-    "admin": 2
+    "stewards": 2,
+    "results": 1,
+    "technical": 6,
+    "admin": 3,
+    "race_director": 5
    },
    "round": 23
   }
