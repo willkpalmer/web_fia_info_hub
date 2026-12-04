@@ -4,6 +4,51 @@
   {
    "event": "Abu Dhabi Grand Prix",
    "event_slug": "abu-dhabi-grand-prix",
+   "num": 27,
+   "title": "Doc 27 - Infringement - Car 18 - Unnecessarily impeding of Car 81",
+   "subject": "Infringement - Car 18 - Unnecessarily impeding of Car 81",
+   "category": "stewards",
+   "url": "https://www.fia.com/system/files/decision-document/2026_abu_dhabi_grand_prix_-_infringement_-_car_18_-_unnecessarily_impeding_of_car_81.pdf",
+   "published": "2026-12-04T17:02",
+   "recalled": false,
+   "cars": [
+    18,
+    81
+   ],
+   "type": "Infringement",
+   "details": {
+    "no_driver": "18 - Lance Stroll",
+    "competitor": "Aston Martin Aramco F1 Team",
+    "time": "17:54",
+    "session": "Free Practice 2",
+    "fact": "Car 18 unnecessarily impeded Car 81 after turn 2.",
+    "infringement": "Breach of Article B4.1.1 of the FIA F1 Regulations.",
+    "decision": "Driver: Reprimand (Driving). This is the driver’s second reprimand of the season.",
+    "reason": "The Stewards heard from the driver of Car 18 (Lance Stroll), team representatives and reviewed positioning/marshalling system data, video, telemetry, team radio and in-car video evidence. Car 18 was already experiencing technical issues during this session, however after turn 1, a significant throttle issue emerged, the car ran off, the driver hit the steering wheel and accidentally engaged the pit lane speed limiter. All of this resulted in a significant reduction of speed just as Car 81 was approaching. The driver of Car 18 explained that as he was in the middle of the track on the racing line, and because he thought Car 81 would pass him on the left, he tried to move off track to the right. However the driver of Car 81 was already committed to passing on the right and therefore had to move off track further to the right, which resulted in that car crossing the grass area at high speed. This was potentially a dangerous situation, and therefore the normal penalty of a formal Warning is escalated to a Driving Reprimand.",
+    "from": "The Stewards",
+    "drivers": [
+     {
+      "car": 18,
+      "name": "Lance Stroll"
+     }
+    ],
+    "refs": [
+     20,
+     27
+    ],
+    "tags": [
+     "Reprimand"
+    ],
+    "outcome": "reprimand"
+   },
+   "related": [
+    20
+   ],
+   "published_local": "2026-12-04T20:02"
+  },
+  {
+   "event": "Abu Dhabi Grand Prix",
+   "event_slug": "abu-dhabi-grand-prix",
    "num": 26,
    "title": "Doc 26 - Infringement - Car 10 - Unnecessarily impeding of Car 27",
    "subject": "Infringement - Car 10 - Unnecessarily impeding of Car 27",
