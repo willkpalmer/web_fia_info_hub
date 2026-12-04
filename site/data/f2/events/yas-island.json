@@ -3,11 +3,11 @@
   "slug": "yas-island",
   "name": "Yas Island",
   "fia_url": "https://www.fia.com/documents/championships/formula-2-championship-44/season/season-2026-2072/event/Yas%20Island",
-  "doc_count": 20,
+  "doc_count": 22,
   "first_published": "2026-12-03T07:16",
-  "last_published": "2026-12-04T13:42",
+  "last_published": "2026-12-04T15:20",
   "first_local": "2026-12-03T10:16",
-  "last_local": "2026-12-04T16:42",
+  "last_local": "2026-12-04T18:20",
   "utc_offset_min": 240,
   "tz_source": "pdf",
   "sessions": [
@@ -50,15 +50,37 @@
    "lon": 54.6031
   },
   "counts": {
+   "results": 3,
+   "technical": 2,
    "stewards": 9,
-   "results": 2,
    "race_director": 4,
-   "admin": 4,
-   "technical": 1
+   "admin": 4
   }
  },
  "season": "Season 2026",
  "documents": [
+  {
+   "num": 22,
+   "title": "Doc 22 - F2 Qualifying - AMENDED provisional classification",
+   "subject": "F2 Qualifying - AMENDED provisional classification",
+   "category": "results",
+   "url": "https://www.fia.com/system/files/decision-document/2026_yas_marina_event_-_f2_qualifying_-_amended_provisional_classification.pdf",
+   "published": "2026-12-04T15:20",
+   "recalled": false,
+   "cars": [],
+   "published_local": "2026-12-04T18:20"
+  },
+  {
+   "num": 21,
+   "title": "Doc 21 - Podium and Parc Ferme instructions - Yas Marina",
+   "subject": "Podium and Parc Ferme instructions - Yas Marina",
+   "category": "technical",
+   "url": "https://www.fia.com/system/files/decision-document/2026_yas_marina_event_-_podium_and_parc_ferme_instructions_-_yas_marina.pdf",
+   "published": "2026-12-04T15:11",
+   "recalled": false,
+   "cars": [],
+   "published_local": "2026-12-04T18:11"
+  },
   {
    "num": 20,
    "title": "Doc 20 - INFRINGEMENT - V2 - F2 Qualifying track limit violations",
@@ -359,6 +381,7 @@
    "published": "2026-12-04T12:45",
    "recalled": false,
    "cars": [],
+   "superseded_by": 22,
    "published_local": "2026-12-04T15:45"
   },
   {
