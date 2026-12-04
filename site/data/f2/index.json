@@ -795,6 +795,63 @@
     "admin": 4
    },
    "round": 13
+  },
+  {
+   "slug": "yas-island",
+   "name": "Yas Island",
+   "fia_url": "https://www.fia.com/documents/championships/formula-2-championship-44/season/season-2026-2072/event/Yas%20Island",
+   "doc_count": 8,
+   "first_published": "2026-12-03T07:16",
+   "last_published": "2026-12-03T15:02",
+   "first_local": "2026-12-03T10:16",
+   "last_local": "2026-12-03T18:02",
+   "utc_offset_min": 240,
+   "tz_source": "name",
+   "sessions": [
+    {
+     "name": "Practice",
+     "start_local": "2026-12-04T11:05",
+     "end_local": "2026-12-04T11:50",
+     "start_utc": "2026-12-04T07:05Z",
+     "end_utc": "2026-12-04T07:50Z",
+     "source": "fia"
+    },
+    {
+     "name": "Qualifying",
+     "start_local": "2026-12-04T15:00",
+     "end_local": "2026-12-04T15:30",
+     "start_utc": "2026-12-04T11:00Z",
+     "end_utc": "2026-12-04T11:30Z",
+     "source": "fia"
+    },
+    {
+     "name": "Sprint Race",
+     "start_local": "2026-12-05T16:15",
+     "end_local": "2026-12-05T17:05",
+     "start_utc": "2026-12-05T12:15Z",
+     "end_utc": "2026-12-05T13:05Z",
+     "source": "fia"
+    },
+    {
+     "name": "Feature Race",
+     "start_local": "2026-12-06T13:15",
+     "end_local": "2026-12-06T14:20",
+     "start_utc": "2026-12-06T09:15Z",
+     "end_utc": "2026-12-06T10:20Z",
+     "source": "fia"
+    }
+   ],
+   "location": {
+    "circuit": "Yas Marina",
+    "lat": 24.4672,
+    "lon": 54.6031
+   },
+   "counts": {
+    "admin": 4,
+    "technical": 1,
+    "race_director": 3
+   },
+   "round": 14
   }
  ],
  "categories": [

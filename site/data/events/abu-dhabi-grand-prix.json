@@ -3,11 +3,11 @@
   "slug": "abu-dhabi-grand-prix",
   "name": "Abu Dhabi Grand Prix",
   "fia_url": "https://www.fia.com/documents/championships/fia-formula-one-world-championship-14/season/season-2026-2072/event/Abu%20Dhabi%20Grand%20Prix",
-  "doc_count": 3,
+  "doc_count": 9,
   "first_published": "2026-12-02T11:01",
-  "last_published": "2026-12-02T14:02",
+  "last_published": "2026-12-03T16:30",
   "first_local": "2026-12-02T14:01",
-  "last_local": "2026-12-02T17:02",
+  "last_local": "2026-12-03T19:30",
   "utc_offset_min": 240,
   "tz_source": "name",
   "sessions": [
@@ -58,12 +58,83 @@
    "lon": 54.6031
   },
   "counts": {
-   "admin": 2,
-   "race_director": 1
+   "technical": 3,
+   "race_director": 4,
+   "admin": 2
   }
  },
  "season": "Season 2026",
  "documents": [
+  {
+   "num": 9,
+   "title": "Doc 9 - Power Unit Information V2",
+   "subject": "Power Unit Information V2",
+   "category": "technical",
+   "url": "https://www.fia.com/system/files/decision-document/2026_abu_dhabi_grand_prix_-_power_unit_information_v2.pdf",
+   "published": "2026-12-03T16:30",
+   "recalled": false,
+   "cars": [],
+   "published_local": "2026-12-03T19:30"
+  },
+  {
+   "num": 8,
+   "title": "Doc 8 - Competition Notes - Circuit Map, Pit Lane Drawing, Emergency Exits Map and Red Zone",
+   "subject": "Competition Notes - Circuit Map, Pit Lane Drawing, Emergency Exits Map and Red Zone",
+   "category": "race_director",
+   "url": "https://www.fia.com/system/files/decision-document/2026_abu_dhabi_grand_prix_-_competition_notes_-_circuit_map_pit_lane_drawing_emergency_exits_map_and_red_zone.pdf",
+   "published": "2026-12-03T15:07",
+   "recalled": false,
+   "cars": [],
+   "published_local": "2026-12-03T18:07"
+  },
+  {
+   "num": 7,
+   "title": "Doc 7 - Race Director's Competition Notes",
+   "subject": "Race Director's Competition Notes",
+   "category": "race_director",
+   "url": "https://www.fia.com/system/files/decision-document/2026_abu_dhabi_grand_prix_-_race_directors_competition_notes.pdf",
+   "published": "2026-12-03T15:04",
+   "recalled": false,
+   "cars": [],
+   "published_local": "2026-12-03T18:04"
+  },
+  {
+   "num": 6,
+   "title": "Doc 6 - Car Display Procedure",
+   "subject": "Car Display Procedure",
+   "category": "race_director",
+   "url": "https://www.fia.com/system/files/decision-document/2026_abu_dhabi_grand_prix_-_car_display_procedure.pdf",
+   "published": "2026-12-03T13:18",
+   "recalled": false,
+   "cars": [],
+   "published_local": "2026-12-03T16:18"
+  },
+  {
+   "num": 5,
+   "title": "Doc 5 - Power Unit Information",
+   "subject": "Power Unit Information",
+   "category": "technical",
+   "url": "https://www.fia.com/system/files/decision-document/2026_abu_dhabi_grand_prix_-_power_unit_information.pdf",
+   "published": "2026-12-03T07:58",
+   "recalled": false,
+   "cars": [],
+   "superseded_by": 9,
+   "published_local": "2026-12-03T10:58"
+  },
+  {
+   "num": 4,
+   "title": "Doc 4 - Post-Race Checks on Car Numbers 27 and 05, 2026 Qatar GP",
+   "subject": "Post-Race Checks on Car Numbers 27 and 05, 2026 Qatar GP",
+   "category": "technical",
+   "url": "https://www.fia.com/system/files/decision-document/2026_abu_dhabi_grand_prix_-_post-race_checks_on_car_numbers_27_and_05_2026_qatar_gp.pdf",
+   "published": "2026-12-03T07:56",
+   "recalled": false,
+   "cars": [
+    5,
+    27
+   ],
+   "published_local": "2026-12-03T10:56"
+  },
   {
    "num": 3,
    "title": "Doc 3 - Timetable V2",
