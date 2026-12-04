@@ -3,11 +3,11 @@
   "slug": "abu-dhabi-grand-prix",
   "name": "Abu Dhabi Grand Prix",
   "fia_url": "https://www.fia.com/documents/championships/fia-formula-one-world-championship-14/season/season-2026-2072/event/Abu%20Dhabi%20Grand%20Prix",
-  "doc_count": 23,
+  "doc_count": 26,
   "first_published": "2026-12-02T11:01",
-  "last_published": "2026-12-04T15:40",
+  "last_published": "2026-12-04T16:55",
   "first_local": "2026-12-02T14:01",
-  "last_local": "2026-12-04T18:40",
+  "last_local": "2026-12-04T19:55",
   "utc_offset_min": 240,
   "tz_source": "pdf",
   "sessions": [
@@ -58,15 +58,118 @@
    "lon": 54.6031
   },
   "counts": {
+   "stewards": 8,
+   "technical": 7,
    "race_director": 6,
    "results": 2,
-   "stewards": 6,
-   "technical": 6,
    "admin": 3
   }
  },
  "season": "Season 2026",
  "documents": [
+  {
+   "num": 26,
+   "title": "Doc 26 - Infringement - Car 10 - Unnecessarily impeding of Car 27",
+   "subject": "Infringement - Car 10 - Unnecessarily impeding of Car 27",
+   "category": "stewards",
+   "url": "https://www.fia.com/system/files/decision-document/2026_abu_dhabi_grand_prix_-_infringement_-_car_10_-_unnecessarily_impeding_of_car_27.pdf",
+   "published": "2026-12-04T16:55",
+   "recalled": false,
+   "cars": [
+    10,
+    27
+   ],
+   "type": "Infringement",
+   "details": {
+    "no_driver": "10 - Pierre Gasly",
+    "competitor": "BWT Alpine F1 Team",
+    "time": "17:08",
+    "session": "Free Practice 2",
+    "fact": "Car 10 unnecessarily impeded Car 27 in turn 4.",
+    "infringement": "Breach of Article B4.1.1 of the FIA F1 Regulations.",
+    "decision": "Driver: Reprimand (Driving). This is the driver’s first reprimand of the season.",
+    "reason": "The Stewards heard from the driver of Car 10 (Pierre Gasly), team representatives and reviewed positioning/marshalling system data, video, team radio and in-car video evidence. The driver of Car 10 stated that this was entirely his fault as he had not properly understood the information conveyed to him by the team in relation to the approach of Car 27. He apologised for the error. As the driver of Car 27 had to take significant evasive action in a high speed part of the track, the penalty has been elevated from a formal Warning to a Driving Reprimand.",
+    "from": "The Stewards",
+    "drivers": [
+     {
+      "car": 10,
+      "name": "Pierre Gasly"
+     }
+    ],
+    "refs": [
+     18,
+     26
+    ],
+    "tags": [
+     "Reprimand"
+    ],
+    "outcome": "reprimand"
+   },
+   "related": [
+    18
+   ],
+   "published_local": "2026-12-04T19:55"
+  },
+  {
+   "num": 25,
+   "title": "Doc 25 - FP1 and FP2 Scrutineering",
+   "subject": "FP1 and FP2 Scrutineering",
+   "category": "technical",
+   "url": "https://www.fia.com/system/files/decision-document/2026_abu_dhabi_grand_prix_-_fp1_and_fp2_scrutineering.pdf",
+   "published": "2026-12-04T16:37",
+   "recalled": false,
+   "cars": [],
+   "published_local": "2026-12-04T19:37"
+  },
+  {
+   "num": 24,
+   "title": "Doc 24 - Infringement - Free Practice 2 Deleted Lap Times - Double Yellow Flags",
+   "subject": "Infringement - Free Practice 2 Deleted Lap Times - Double Yellow Flags",
+   "category": "stewards",
+   "url": "https://www.fia.com/system/files/decision-document/2026_abu_dhabi_grand_prix_-_infringement_-_free_practice_2_deleted_lap_times_-_double_yellow_flags.pdf",
+   "published": "2026-12-04T16:35",
+   "recalled": false,
+   "cars": [],
+   "type": "Infringement",
+   "details": {
+    "session": "Free Practice 2",
+    "fact": "The F1 Cars passed through a double waved yellow flag marshalling sector.",
+    "decision": "Deletion of the lap times shown in accordance with Article 12.4.1.e of the FIA International Sporting Code.",
+    "from": "The Stewards",
+    "table_rows": {
+     "77": 1,
+     "51": 1,
+     "12": 1,
+     "87": 1
+    },
+    "drivers": [
+     {
+      "car": 77,
+      "name": "Valtteri Bottas"
+     },
+     {
+      "car": 51,
+      "name": "Rafael Camara"
+     },
+     {
+      "car": 12,
+      "name": "Kimi Antonelli"
+     },
+     {
+      "car": 87,
+      "name": "Oliver Bearman"
+     }
+    ],
+    "refs": [
+     24
+    ],
+    "tags": [
+     "Lap time deleted"
+    ],
+    "outcome": "deleted"
+   },
+   "published_local": "2026-12-04T19:35"
+  },
   {
    "num": 23,
    "title": "Doc 23 - Race Director Notes - SC2 - SC1 Times",
@@ -207,6 +310,9 @@
      18
     ]
    },
+   "related": [
+    26
+   ],
    "published_local": "2026-12-04T18:12"
   },
   {

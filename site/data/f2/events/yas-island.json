@@ -3,11 +3,11 @@
   "slug": "yas-island",
   "name": "Yas Island",
   "fia_url": "https://www.fia.com/documents/championships/formula-2-championship-44/season/season-2026-2072/event/Yas%20Island",
-  "doc_count": 22,
+  "doc_count": 25,
   "first_published": "2026-12-03T07:16",
-  "last_published": "2026-12-04T15:20",
+  "last_published": "2026-12-04T16:45",
   "first_local": "2026-12-03T10:16",
-  "last_local": "2026-12-04T18:20",
+  "last_local": "2026-12-04T19:45",
   "utc_offset_min": 240,
   "tz_source": "pdf",
   "sessions": [
@@ -50,8 +50,8 @@
    "lon": 54.6031
   },
   "counts": {
-   "results": 3,
-   "technical": 2,
+   "results": 5,
+   "technical": 3,
    "stewards": 9,
    "race_director": 4,
    "admin": 4
@@ -59,6 +59,39 @@
  },
  "season": "Season 2026",
  "documents": [
+  {
+   "num": 25,
+   "title": "Doc 25 - F2 Race 1 (Sprint) - provisional starting grid",
+   "subject": "F2 Race 1 (Sprint) - provisional starting grid",
+   "category": "results",
+   "url": "https://www.fia.com/system/files/decision-document/2026_yas_marina_event_-_f2_race_1_sprint_-_provisional_starting_grid.pdf",
+   "published": "2026-12-04T16:45",
+   "recalled": false,
+   "cars": [],
+   "published_local": "2026-12-04T19:45"
+  },
+  {
+   "num": 24,
+   "title": "Doc 24 - F2 Qualifying - final classification",
+   "subject": "F2 Qualifying - final classification",
+   "category": "results",
+   "url": "https://www.fia.com/system/files/decision-document/2026_yas_marina_event_-_f2_qualifying_-_final_classification.pdf",
+   "published": "2026-12-04T16:41",
+   "recalled": false,
+   "cars": [],
+   "published_local": "2026-12-04T19:41"
+  },
+  {
+   "num": 23,
+   "title": "Doc 23 - Technical Report 2",
+   "subject": "Technical Report 2",
+   "category": "technical",
+   "url": "https://www.fia.com/system/files/decision-document/2026_yas_marina_event_-_technical_report_2.pdf",
+   "published": "2026-12-04T16:24",
+   "recalled": false,
+   "cars": [],
+   "published_local": "2026-12-04T19:24"
+  },
   {
    "num": 22,
    "title": "Doc 22 - F2 Qualifying - AMENDED provisional classification",
