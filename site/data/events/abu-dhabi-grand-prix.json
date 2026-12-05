@@ -3,11 +3,11 @@
   "slug": "abu-dhabi-grand-prix",
   "name": "Abu Dhabi Grand Prix",
   "fia_url": "https://www.fia.com/documents/championships/fia-formula-one-world-championship-14/season/season-2026-2072/event/Abu%20Dhabi%20Grand%20Prix",
-  "doc_count": 41,
+  "doc_count": 44,
   "first_published": "2026-12-02T11:01",
-  "last_published": "2026-12-05T16:55",
+  "last_published": "2026-12-05T19:36",
   "first_local": "2026-12-02T14:01",
-  "last_local": "2026-12-05T19:55",
+  "last_local": "2026-12-05T22:36",
   "utc_offset_min": 240,
   "tz_source": "pdf",
   "sessions": [
@@ -58,15 +58,48 @@
    "lon": 54.6031
   },
   "counts": {
+   "results": 6,
+   "technical": 9,
    "stewards": 17,
-   "technical": 8,
-   "results": 4,
    "race_director": 9,
    "admin": 3
   }
  },
  "season": "Season 2026",
  "documents": [
+  {
+   "num": 44,
+   "title": "Doc 44 - Provisional Starting Grid",
+   "subject": "Provisional Starting Grid",
+   "category": "results",
+   "url": "https://www.fia.com/system/files/decision-document/2026_abu_dhabi_grand_prix_-_provisional_starting_grid.pdf",
+   "published": "2026-12-05T19:36",
+   "recalled": false,
+   "cars": [],
+   "published_local": "2026-12-05T22:36"
+  },
+  {
+   "num": 43,
+   "title": "Doc 43 - Final Qualifying Classification",
+   "subject": "Final Qualifying Classification",
+   "category": "results",
+   "url": "https://www.fia.com/system/files/decision-document/2026_abu_dhabi_grand_prix_-_final_qualifying_classification.pdf",
+   "published": "2026-12-05T19:35",
+   "recalled": false,
+   "cars": [],
+   "published_local": "2026-12-05T22:35"
+  },
+  {
+   "num": 42,
+   "title": "Doc 42 - FP3 and Qualifying Scrutineering",
+   "subject": "FP3 and Qualifying Scrutineering",
+   "category": "technical",
+   "url": "https://www.fia.com/system/files/decision-document/2026_abu_dhabi_grand_prix_-_fp3_and_qualifying_scrutineering.pdf",
+   "published": "2026-12-05T19:30",
+   "recalled": false,
+   "cars": [],
+   "published_local": "2026-12-05T22:30"
+  },
   {
    "num": 41,
    "title": "Doc 41 - Infringement - Qualifying Deleted Lap Times",

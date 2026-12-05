@@ -3,11 +3,11 @@
   "slug": "yas-island",
   "name": "Yas Island",
   "fia_url": "https://www.fia.com/documents/championships/formula-2-championship-44/season/season-2026-2072/event/Yas%20Island",
-  "doc_count": 51,
+  "doc_count": 53,
   "first_published": "2026-12-03T07:16",
-  "last_published": "2026-12-05T18:14",
+  "last_published": "2026-12-05T18:25",
   "first_local": "2026-12-03T10:16",
-  "last_local": "2026-12-05T21:14",
+  "last_local": "2026-12-05T21:25",
   "utc_offset_min": 240,
   "tz_source": "pdf",
   "sessions": [
@@ -50,15 +50,37 @@
    "lon": 54.6031
   },
   "counts": {
+   "results": 9,
    "stewards": 32,
    "technical": 4,
-   "results": 7,
    "race_director": 4,
    "admin": 4
   }
  },
  "season": "Season 2026",
  "documents": [
+  {
+   "num": 53,
+   "title": "Doc 53 - F2 Race 2 (Feature) - provisional grid",
+   "subject": "F2 Race 2 (Feature) - provisional grid",
+   "category": "results",
+   "url": "https://www.fia.com/system/files/decision-document/2026_yas_marina_event_-_f2_race_2_feature_-_provisional_grid.pdf",
+   "published": "2026-12-05T18:25",
+   "recalled": false,
+   "cars": [],
+   "published_local": "2026-12-05T21:25"
+  },
+  {
+   "num": 52,
+   "title": "Doc 52 - F2 Race 1 (Sprint) - final classification",
+   "subject": "F2 Race 1 (Sprint) - final classification",
+   "category": "results",
+   "url": "https://www.fia.com/system/files/decision-document/2026_yas_marina_event_-_f2_race_1_sprint_-_final_classification.pdf",
+   "published": "2026-12-05T18:24",
+   "recalled": false,
+   "cars": [],
+   "published_local": "2026-12-05T21:24"
+  },
   {
    "num": 51,
    "title": "Doc 51 - INFRINGEMENT - Race 1 T16 track limits",
