@@ -16584,6 +16584,297 @@
   {
    "event": "Yas Island",
    "event_slug": "yas-island",
+   "num": 51,
+   "title": "Doc 51 - INFRINGEMENT - Race 1 T16 track limits",
+   "subject": "INFRINGEMENT - Race 1 T16 track limits",
+   "category": "stewards",
+   "url": "https://www.fia.com/system/files/decision-document/2026_yas_marina_event_-_infringement_-_race_1_t16_track_limits.pdf",
+   "published": "2026-12-05T18:14",
+   "recalled": false,
+   "cars": [],
+   "type": "Infringement",
+   "details": {
+    "session": "Race 1",
+    "fact": "The car below did not use the track at Turn 16.",
+    "decision": "Deletion of the lap time shown in accordance with Article 12.4.1.e of the FIA International Sporting Code - lap and next lap.",
+    "reason": "The Stewards received timing information from the Race Director. The cars left the track. The penalty was applied in accordance with Article 12.4.1.e of the FIA International Sporting Code as advised by the item 17.2 of the Race Director’s Competition Notes.",
+    "from": "The Stewards",
+    "infringement": "Breach of Appendix L, Chapter IV, Article 2c of the FIA International Sporting Code and Article 27.3 of the FIA F2 Sporting Regulations.",
+    "table_rows": {
+     "16": 2,
+     "17": 1
+    },
+    "drivers": [
+     {
+      "car": 16,
+      "name": "Tuukka Taponen"
+     },
+     {
+      "car": 17,
+      "name": "Tasanapol Inthraphuvasak"
+     }
+    ],
+    "refs": [
+     51
+    ],
+    "tags": [
+     "Lap time deleted"
+    ],
+    "outcome": "deleted"
+   },
+   "published_local": "2026-12-05T21:14"
+  },
+  {
+   "event": "Yas Island",
+   "event_slug": "yas-island",
+   "num": 50,
+   "title": "Doc 50 - INFRINGEMENT - Race 1 track limit violations",
+   "subject": "INFRINGEMENT - Race 1 track limit violations",
+   "category": "stewards",
+   "url": "https://www.fia.com/system/files/decision-document/2026_yas_marina_event_-_infringement_-_race_1_track_limit_violations.pdf",
+   "published": "2026-12-05T18:12",
+   "recalled": false,
+   "cars": [],
+   "type": "Infringement",
+   "details": {
+    "session": "Race 1",
+    "fact": "The cars below did not use the track at the turns detailed below. Incident       Lap",
+    "decision": "Deletion of the lap times shown in accordance with Article 12.4.1.e of the FIA International Sporting Code. YAS MARINA EVENT 3 TO 6 DECEMBER 2026",
+    "reason": "The Stewards received timing information from the Race Director. The cars left the track. The penalty was applied in accordance with Article 12.4.1.e of the FIA International Sporting Code as advised by the item 17.2 of the Race Director’s Competition Notes.",
+    "from": "The Stewards",
+    "infringement": "Breach of Appendix L, Chapter IV, Article 2c of the FIA International Sporting Code and Article 27.3 of the FIA F2 Sporting Regulations.",
+    "table_rows": {
+     "5": 6,
+     "14": 4,
+     "20": 1,
+     "4": 4,
+     "1": 4,
+     "8": 2,
+     "16": 4,
+     "21": 5,
+     "7": 3,
+     "15": 2,
+     "2": 4,
+     "17": 5,
+     "23": 4,
+     "24": 1,
+     "9": 2,
+     "25": 5,
+     "6": 1,
+     "3": 1,
+     "10": 1
+    },
+    "drivers": [
+     {
+      "car": 5,
+      "name": "Noel Leon"
+     },
+     {
+      "car": 14,
+      "name": "Martinius Stenshorne"
+     },
+     {
+      "car": 20,
+      "name": "Emerson Fittipaldi"
+     },
+     {
+      "car": 4,
+      "name": "Roman Bilinski"
+     },
+     {
+      "car": 1,
+      "name": "Freddie Slater"
+     },
+     {
+      "car": 8,
+      "name": "Sebastian Montoya"
+     },
+     {
+      "car": 16,
+      "name": "Tuukka Taponen"
+     },
+     {
+      "car": 21,
+      "name": "Nicolas Pino"
+     },
+     {
+      "car": 7,
+      "name": "Dino Beganovic"
+     },
+     {
+      "car": 15,
+      "name": "Alexander Dunne"
+     },
+     {
+      "car": 2,
+      "name": "Joshua Durksen"
+     },
+     {
+      "car": 17,
+      "name": "Tasanapol Inthraphuvasak"
+     },
+     {
+      "car": 23,
+      "name": "Rafael Villagomez"
+     },
+     {
+      "car": 24,
+      "name": "Laurens Van Hoepen"
+     },
+     {
+      "car": 9,
+      "name": "Gabriele Mini"
+     },
+     {
+      "car": 25,
+      "name": "John Bennett"
+     },
+     {
+      "car": 6,
+      "name": "Nikola Tsolov"
+     },
+     {
+      "car": 3,
+      "name": "Ritomo Miyata"
+     },
+     {
+      "car": 10,
+      "name": "Oliver Goethe"
+     }
+    ],
+    "refs": [
+     50
+    ],
+    "tags": [
+     "Lap time deleted"
+    ],
+    "outcome": "deleted"
+   },
+   "published_local": "2026-12-05T21:12"
+  },
+  {
+   "event": "Yas Island",
+   "event_slug": "yas-island",
+   "num": 49,
+   "title": "Doc 49 - INFRINGEMENT - Car 25 - Exceeded track limits x5",
+   "subject": "INFRINGEMENT - Car 25 - Exceeded track limits x5",
+   "category": "stewards",
+   "url": "https://www.fia.com/system/files/decision-document/2026_yas_marina_event_-_infringement_-_car_25_-_exceeded_track_limits_x5.pdf",
+   "published": "2026-12-05T17:59",
+   "recalled": false,
+   "cars": [
+    25
+   ],
+   "type": "Infringement",
+   "details": {
+    "no_driver": "25 - John Bennett",
+    "competitor": "Trident Motorsport",
+    "time": "16:49",
+    "session": "Race 1",
+    "fact": "Car 25 (Bennett) exceeded track limits on 5 separate occasions.",
+    "infringement": "Breach of Article 27.3 of the FIA Formula 2 Sporting Regulations.",
+    "decision": "Five seconds (5) time penalty in accordance with Article 39.3 (a) of the FIA F2 Sporting Regulations. No driver penalty points are associated with this infringement.",
+    "reason": "The Stewards received a report from the Race Director and reviewed video footage. Having considered the matter extensively, the Stewards determined that Car 25 exceeded track limits on 5 separate occasions and therefore penalised him accordingly.",
+    "from": "The Stewards",
+    "drivers": [
+     {
+      "car": 25,
+      "name": "John Bennett"
+     }
+    ],
+    "refs": [
+     49
+    ],
+    "tags": [
+     "5s time penalty"
+    ],
+    "outcome": "penalty"
+   },
+   "published_local": "2026-12-05T20:59"
+  },
+  {
+   "event": "Yas Island",
+   "event_slug": "yas-island",
+   "num": 48,
+   "title": "Doc 48 - INFRINGEMENT - Car 25 - Exceeded track limits x4",
+   "subject": "INFRINGEMENT - Car 25 - Exceeded track limits x4",
+   "category": "stewards",
+   "url": "https://www.fia.com/system/files/decision-document/2026_yas_marina_event_-_infringement_-_car_25_-_exceeded_track_limits_x4.pdf",
+   "published": "2026-12-05T17:59",
+   "recalled": false,
+   "cars": [
+    25
+   ],
+   "type": "Infringement",
+   "details": {
+    "no_driver": "25 - John Bennett",
+    "competitor": "Trident Motorsport",
+    "time": "16:47",
+    "session": "Race 1",
+    "fact": "Car 25 (Bennett) exceeded track limits on 4 separate occasions.",
+    "infringement": "Breach of Article 27.3 of the FIA Formula 2 Sporting Regulations.",
+    "decision": "Five seconds (5) time penalty in accordance with Article 39.3 (a) of the FIA F2 Sporting Regulations. No driver penalty points are associated with this infringement.",
+    "reason": "The Stewards received a report from the Race Director and reviewed video footage. Having considered the matter extensively, the Stewards determined that Car 25 exceeded track limits on 4 separate occasions and therefore penalised him accordingly.",
+    "from": "The Stewards",
+    "drivers": [
+     {
+      "car": 25,
+      "name": "John Bennett"
+     }
+    ],
+    "refs": [
+     48
+    ],
+    "tags": [
+     "5s time penalty"
+    ],
+    "outcome": "penalty"
+   },
+   "published_local": "2026-12-05T20:59"
+  },
+  {
+   "event": "Yas Island",
+   "event_slug": "yas-island",
+   "num": 47,
+   "title": "Doc 47 - INFRINGEMENT - Car 5 - Exceeded track limits x4",
+   "subject": "INFRINGEMENT - Car 5 - Exceeded track limits x4",
+   "category": "stewards",
+   "url": "https://www.fia.com/system/files/decision-document/2026_yas_marina_event_-_infringement_-_car_5_-_exceeded_track_limits_x4.pdf",
+   "published": "2026-12-05T17:59",
+   "recalled": false,
+   "cars": [
+    5
+   ],
+   "type": "Infringement",
+   "details": {
+    "no_driver": "5 - Noel Leon",
+    "competitor": "Campos Racing",
+    "time": "16:53",
+    "session": "Race 1",
+    "fact": "Car 5 (Leon) exceeded track limits on 4 separate occasions.",
+    "infringement": "Breach of Article 27.3 of the FIA Formula 2 Sporting Regulations.",
+    "decision": "Five seconds (5) time penalty in accordance with Article 39.3 (a) of the FIA F2 Sporting Regulations. No driver penalty points are associated with this infringement.",
+    "reason": "The Stewards received a report from the Race Director and reviewed video footage. Having considered the matter extensively, the Stewards determined that Car 5 exceeded track limits on 4 separate occasions and therefore penalised him accordingly.",
+    "from": "The Stewards",
+    "drivers": [
+     {
+      "car": 5,
+      "name": "Noel Leon"
+     }
+    ],
+    "refs": [
+     47
+    ],
+    "tags": [
+     "5s time penalty"
+    ],
+    "outcome": "penalty"
+   },
+   "published_local": "2026-12-05T20:59"
+  },
+  {
+   "event": "Yas Island",
+   "event_slug": "yas-island",
    "num": 46,
    "title": "Doc 46 - INFRINGEMENT - Car 17 - Exceeded track limits x6",
    "subject": "INFRINGEMENT - Car 17 - Exceeded track limits x6",

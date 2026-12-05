@@ -800,11 +800,11 @@
    "slug": "yas-island",
    "name": "Yas Island",
    "fia_url": "https://www.fia.com/documents/championships/formula-2-championship-44/season/season-2026-2072/event/Yas%20Island",
-   "doc_count": 46,
+   "doc_count": 51,
    "first_published": "2026-12-03T07:16",
-   "last_published": "2026-12-05T17:58",
+   "last_published": "2026-12-05T18:14",
    "first_local": "2026-12-03T10:16",
-   "last_local": "2026-12-05T20:58",
+   "last_local": "2026-12-05T21:14",
    "utc_offset_min": 240,
    "tz_source": "pdf",
    "sessions": [
@@ -847,7 +847,7 @@
     "lon": 54.6031
    },
    "counts": {
-    "stewards": 27,
+    "stewards": 32,
     "technical": 4,
     "results": 7,
     "race_director": 4,
