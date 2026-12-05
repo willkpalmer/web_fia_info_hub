@@ -3,11 +3,11 @@
   "slug": "abu-dhabi-grand-prix",
   "name": "Abu Dhabi Grand Prix",
   "fia_url": "https://www.fia.com/documents/championships/fia-formula-one-world-championship-14/season/season-2026-2072/event/Abu%20Dhabi%20Grand%20Prix",
-  "doc_count": 28,
+  "doc_count": 32,
   "first_published": "2026-12-02T11:01",
-  "last_published": "2026-12-04T17:21",
+  "last_published": "2026-12-05T12:46",
   "first_local": "2026-12-02T14:01",
-  "last_local": "2026-12-04T20:21",
+  "last_local": "2026-12-05T15:46",
   "utc_offset_min": 240,
   "tz_source": "pdf",
   "sessions": [
@@ -58,15 +58,59 @@
    "lon": 54.6031
   },
   "counts": {
+   "results": 3,
+   "race_director": 9,
    "stewards": 10,
    "technical": 7,
-   "race_director": 6,
-   "results": 2,
    "admin": 3
   }
  },
  "season": "Season 2026",
  "documents": [
+  {
+   "num": 32,
+   "title": "Doc 32 - Free Practice 3 Classification",
+   "subject": "Free Practice 3 Classification",
+   "category": "results",
+   "url": "https://www.fia.com/system/files/decision-document/2026_abu_dhabi_grand_prix_-_free_practice_3_classification.pdf",
+   "published": "2026-12-05T12:46",
+   "recalled": false,
+   "cars": [],
+   "published_local": "2026-12-05T15:46"
+  },
+  {
+   "num": 31,
+   "title": "Doc 31 - Race Director's Competition Notes V2",
+   "subject": "Race Director's Competition Notes V2",
+   "category": "race_director",
+   "url": "https://www.fia.com/system/files/decision-document/2026_abu_dhabi_grand_prix_-_race_directors_competition_notes_v2.pdf",
+   "published": "2026-12-05T09:37",
+   "recalled": false,
+   "cars": [],
+   "published_local": "2026-12-05T12:37"
+  },
+  {
+   "num": 30,
+   "title": "Doc 30 - Curfew Period 3",
+   "subject": "Curfew Period 3",
+   "category": "race_director",
+   "url": "https://www.fia.com/system/files/decision-document/2026_abu_dhabi_grand_prix_-_curfew_period_3.pdf",
+   "published": "2026-12-05T08:52",
+   "recalled": false,
+   "cars": [],
+   "published_local": "2026-12-05T11:52"
+  },
+  {
+   "num": 29,
+   "title": "Doc 29 - Post-Qualifying Procedure",
+   "subject": "Post-Qualifying Procedure",
+   "category": "race_director",
+   "url": "https://www.fia.com/system/files/decision-document/2026_abu_dhabi_grand_prix_-_post-qualifying_procedure.pdf",
+   "published": "2026-12-05T08:47",
+   "recalled": false,
+   "cars": [],
+   "published_local": "2026-12-05T11:47"
+  },
   {
    "num": 28,
    "title": "Doc 28 - Infringement - Free Practice 2 Deleted Lap Times",
@@ -722,6 +766,7 @@
    "published": "2026-12-03T15:04",
    "recalled": false,
    "cars": [],
+   "superseded_by": 31,
    "published_local": "2026-12-03T18:04"
   },
   {
