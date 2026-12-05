@@ -4,6 +4,150 @@
   {
    "event": "Abu Dhabi Grand Prix",
    "event_slug": "abu-dhabi-grand-prix",
+   "num": 41,
+   "title": "Doc 41 - Infringement - Qualifying Deleted Lap Times",
+   "subject": "Infringement - Qualifying Deleted Lap Times",
+   "category": "stewards",
+   "url": "https://www.fia.com/system/files/decision-document/2026_abu_dhabi_grand_prix_-_infringement_-_qualifying_deleted_lap_times.pdf",
+   "published": "2026-12-05T16:55",
+   "recalled": false,
+   "cars": [],
+   "type": "Infringement",
+   "details": {
+    "session": "Qualifying",
+    "fact": "The F1 Cars below did not use the track at turns 1, 2, 6 and 16.",
+    "infringement": "Breach of Appendix L Chapter IV Article 2 c) of the FIA International Sporting Code and Article B1.8.6 of the FIA F1 Regulations.",
+    "decision": "Deletion of the lap times shown in accordance with Article 12.4.1.e of the FIA International Sporting Code.",
+    "from": "The Stewards",
+    "table_rows": {
+     "18": 1,
+     "51": 2,
+     "12": 1,
+     "27": 2,
+     "6": 1
+    },
+    "drivers": [
+     {
+      "car": 18,
+      "name": "Lance Stroll"
+     },
+     {
+      "car": 51,
+      "name": "Rafael Camara"
+     },
+     {
+      "car": 12,
+      "name": "Kimi Antonelli"
+     },
+     {
+      "car": 27,
+      "name": "Nico Hulkenberg"
+     },
+     {
+      "car": 6,
+      "name": "Isack Hadjar"
+     }
+    ],
+    "refs": [
+     41
+    ],
+    "tags": [
+     "Lap time deleted"
+    ],
+    "outcome": "deleted"
+   },
+   "published_local": "2026-12-05T19:55"
+  },
+  {
+   "event": "Abu Dhabi Grand Prix",
+   "event_slug": "abu-dhabi-grand-prix",
+   "num": 40,
+   "title": "Doc 40 - Decision - Qualifying SC2-SC1 Times",
+   "subject": "Decision - Qualifying SC2-SC1 Times",
+   "category": "stewards",
+   "url": "https://www.fia.com/system/files/decision-document/2026_abu_dhabi_grand_prix_-_decision_-_qualifying_sc2-sc1_times.pdf",
+   "published": "2026-12-05T16:50",
+   "recalled": false,
+   "cars": [],
+   "type": "Decision",
+   "details": {
+    "session": "Qualifying",
+    "fact": "The F1 Car below exceeded the 1:35.0 time limit between the Safety Car lines.",
+    "infringement": "Alleged breach of Article B1.8.5 of the FIA F1 Regulations and Article 12.2.1.i of the FIA International Sporting Code (non-compliance with the Race Director’s Competition Notes, item 1, document 31).",
+    "decision": "No further action.",
+    "from": "The Stewards",
+    "reason": "The Stewards thoroughly reviewed Marshalling/Positioning data, timing data, on-board cameras and CCTV cameras. The driver concerned stayed at or above speeds necessary to stay below 1:35.0 around the vast majority of the circuit. However, in all cases the Stewards determined that the driver took appropriate actions to not impede other drivers, and in all cases, the driver slowed down significantly to allow other drivers to pass while giving those drivers a clear track. The Stewards therefore determine that the driver concerned did not drive “unnecessarily slowly”, and that they were above the maximum time because they took appropriate steps, and we therefore take no further action.",
+    "table_rows": {
+     "81": 1
+    },
+    "drivers": [
+     {
+      "car": 81,
+      "name": "Oscar Piastri"
+     }
+    ],
+    "refs": [
+     31,
+     40
+    ],
+    "tags": [
+     "No further action"
+    ],
+    "outcome": "nfa"
+   },
+   "related": [
+    31
+   ],
+   "published_local": "2026-12-05T19:50"
+  },
+  {
+   "event": "Abu Dhabi Grand Prix",
+   "event_slug": "abu-dhabi-grand-prix",
+   "num": 39,
+   "title": "Doc 39 - Infringement - Car 87 - Unsafe release",
+   "subject": "Infringement - Car 87 - Unsafe release",
+   "category": "stewards",
+   "url": "https://www.fia.com/system/files/decision-document/2026_abu_dhabi_grand_prix_-_infringement_-_car_87_-_unsafe_release.pdf",
+   "published": "2026-12-05T16:44",
+   "recalled": false,
+   "cars": [
+    87
+   ],
+   "type": "Infringement",
+   "details": {
+    "no_driver": "87 - Oliver Bearman",
+    "competitor": "TGR Haas F1 Team",
+    "time": "18:43",
+    "session": "Qualifying",
+    "fact": "Car 87 was released in an unsafe manner into the path of Car 3.",
+    "infringement": "Breach of Article B1.6.2a of the FIA F1 Regulations.",
+    "decision": "The competitor (TGR Haas F1 Team) is fined €5,000.",
+    "reason": "The Stewards heard from the team representatives and reviewed video evidence. It was clear that Car 87 was released into the path of Car 3. Accordingly, consistent with similar incidents this year, a fine of €5,000 is imposed.",
+    "from": "The Stewards",
+    "drivers": [
+     {
+      "car": 87,
+      "name": "Oliver Bearman"
+     }
+    ],
+    "refs": [
+     35,
+     39
+    ],
+    "tags": [
+     "Fine"
+    ],
+    "outcome": "penalty",
+    "fine_eur": 5000
+   },
+   "related": [
+    35
+   ],
+   "published_local": "2026-12-05T19:44"
+  },
+  {
+   "event": "Abu Dhabi Grand Prix",
+   "event_slug": "abu-dhabi-grand-prix",
    "num": 34,
    "title": "Doc 34 - Infringement - Free Practice 3 Deleted Lap Times",
    "subject": "Infringement - Free Practice 3 Deleted Lap Times",

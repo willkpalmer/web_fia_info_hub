@@ -3,11 +3,11 @@
   "slug": "yas-island",
   "name": "Yas Island",
   "fia_url": "https://www.fia.com/documents/championships/formula-2-championship-44/season/season-2026-2072/event/Yas%20Island",
-  "doc_count": 27,
+  "doc_count": 46,
   "first_published": "2026-12-03T07:16",
-  "last_published": "2026-12-05T14:21",
+  "last_published": "2026-12-05T17:58",
   "first_local": "2026-12-03T10:16",
-  "last_local": "2026-12-05T17:21",
+  "last_local": "2026-12-05T20:58",
   "utc_offset_min": 240,
   "tz_source": "pdf",
   "sessions": [
@@ -50,15 +50,696 @@
    "lon": 54.6031
   },
   "counts": {
+   "stewards": 27,
+   "technical": 4,
    "results": 7,
-   "technical": 3,
-   "stewards": 9,
    "race_director": 4,
    "admin": 4
   }
  },
  "season": "Season 2026",
  "documents": [
+  {
+   "num": 46,
+   "title": "Doc 46 - INFRINGEMENT - Car 17 - Exceeded track limits x6",
+   "subject": "INFRINGEMENT - Car 17 - Exceeded track limits x6",
+   "category": "stewards",
+   "url": "https://www.fia.com/system/files/decision-document/2026_yas_marina_event_-_infringement_-_car_17_-_exceeded_track_limits_x6.pdf",
+   "published": "2026-12-05T17:58",
+   "recalled": false,
+   "cars": [
+    17
+   ],
+   "type": "Infringement",
+   "details": {
+    "no_driver": "17 - Tasanapol Inthraphuvasak",
+    "competitor": "ART Grand Prix",
+    "time": "16:55",
+    "session": "Race 1",
+    "fact": "Car 17 (Inthraphuvasak) exceeded track limits on 6 separate occasions.",
+    "infringement": "Breach of Article 27.3 of the FIA Formula 2 Sporting Regulations.",
+    "decision": "Five seconds (5) time penalty in accordance with Article 39.3 (a) of the FIA F2 Sporting Regulations. No driver penalty points are associated with this infringement.",
+    "reason": "The Stewards received a report from the Race Director and reviewed video footage. Having considered the matter extensively, the Stewards determined that Car 17 exceeded track limits on 6 separate occasions and therefore penalised him accordingly.",
+    "from": "The Stewards",
+    "drivers": [
+     {
+      "car": 17,
+      "name": "Tasanapol Inthraphuvasak"
+     }
+    ],
+    "refs": [
+     46
+    ],
+    "tags": [
+     "5s time penalty"
+    ],
+    "outcome": "penalty"
+   },
+   "published_local": "2026-12-05T20:58"
+  },
+  {
+   "num": 45,
+   "title": "Doc 45 - INFRINGEMENT - Car 17 - Exceeded track limits x5",
+   "subject": "INFRINGEMENT - Car 17 - Exceeded track limits x5",
+   "category": "stewards",
+   "url": "https://www.fia.com/system/files/decision-document/2026_yas_marina_event_-_infringement_-_car_17_-_exceeded_track_limits_x5.pdf",
+   "published": "2026-12-05T17:57",
+   "recalled": false,
+   "cars": [
+    17
+   ],
+   "type": "Infringement",
+   "details": {
+    "no_driver": "17 - Tasanapol Inthraphuvasak",
+    "competitor": "ART Grand Prix",
+    "time": "16:50",
+    "session": "Race 1",
+    "fact": "Car 17 (Inthraphuvasak) exceeded track limits on 5 separate occasions.",
+    "infringement": "Breach of Article 27.3 of the FIA Formula 2 Sporting Regulations.",
+    "decision": "Five seconds (5) time penalty in accordance with Article 39.3 (a) of the FIA F2 Sporting Regulations. No driver penalty points are associated with this infringement.",
+    "reason": "The Stewards received a report from the Race Director and reviewed video footage. Having considered the matter extensively, the Stewards determined that Car 17 exceeded track limits on 5 separate occasions and therefore penalised him accordingly.",
+    "from": "The Stewards",
+    "drivers": [
+     {
+      "car": 17,
+      "name": "Tasanapol Inthraphuvasak"
+     }
+    ],
+    "refs": [
+     45
+    ],
+    "tags": [
+     "5s time penalty"
+    ],
+    "outcome": "penalty"
+   },
+   "published_local": "2026-12-05T20:57"
+  },
+  {
+   "num": 44,
+   "title": "Doc 44 - INFRINGEMENT - Car 17 - Exceeded track limits x4",
+   "subject": "INFRINGEMENT - Car 17 - Exceeded track limits x4",
+   "category": "stewards",
+   "url": "https://www.fia.com/system/files/decision-document/2026_yas_marina_event_-_infringement_-_car_17_-_exceeded_track_limits_x4.pdf",
+   "published": "2026-12-05T17:57",
+   "recalled": false,
+   "cars": [
+    17
+   ],
+   "type": "Infringement",
+   "details": {
+    "no_driver": "17 - Tasanapol Inthraphuvasak",
+    "competitor": "ART Grand Prix",
+    "time": "16:50",
+    "session": "Race 1",
+    "fact": "Car 17 (Inthraphuvasak) exceeded track limits on 4 separate occasions.",
+    "infringement": "Breach of Article 27.3 of the FIA Formula 2 Sporting Regulations.",
+    "decision": "Five seconds (5) time penalty in accordance with Article 39.3 (a) of the FIA F2 Sporting Regulations. No driver penalty points are associated with this infringement.",
+    "reason": "The Stewards received a report from the Race Director and reviewed video footage. Having considered the matter extensively, the Stewards determined that Car 17 exceeded track limits on 4 separate occasions and therefore penalised him accordingly.",
+    "from": "The Stewards",
+    "drivers": [
+     {
+      "car": 17,
+      "name": "Tasanapol Inthraphuvasak"
+     }
+    ],
+    "refs": [
+     44
+    ],
+    "tags": [
+     "5s time penalty"
+    ],
+    "outcome": "penalty"
+   },
+   "published_local": "2026-12-05T20:57"
+  },
+  {
+   "num": 43,
+   "title": "Doc 43 - INFRINGEMENT - Car 23 - Exceeded track limits x4",
+   "subject": "INFRINGEMENT - Car 23 - Exceeded track limits x4",
+   "category": "stewards",
+   "url": "https://www.fia.com/system/files/decision-document/2026_yas_marina_event_-_infringement_-_car_23_-_exceeded_track_limits_x4.pdf",
+   "published": "2026-12-05T17:56",
+   "recalled": false,
+   "cars": [
+    23
+   ],
+   "type": "Infringement",
+   "details": {
+    "no_driver": "23 - Rafael Villagomez",
+    "competitor": "Van Amersfoort Racing",
+    "time": "16:57",
+    "session": "Race 1",
+    "fact": "Car 23 (Villagomez) exceeded track limits on 4 separate occasions.",
+    "infringement": "Breach of Article 27.3 of the FIA Formula 2 Sporting Regulations.",
+    "decision": "Five seconds (5) time penalty in accordance with Article 39.3 (a) of the FIA F2 Sporting Regulations. No driver penalty points are associated with this infringement.",
+    "reason": "The Stewards received a report from the Race Director and reviewed video footage. Having considered the matter extensively, the Stewards determined that Car 23 exceeded track limits on 4 separate occasions and therefore penalised him accordingly.",
+    "from": "The Stewards",
+    "drivers": [
+     {
+      "car": 23,
+      "name": "Rafael Villagomez"
+     }
+    ],
+    "refs": [
+     43
+    ],
+    "tags": [
+     "5s time penalty"
+    ],
+    "outcome": "penalty"
+   },
+   "published_local": "2026-12-05T20:56"
+  },
+  {
+   "num": 42,
+   "title": "Doc 42 - INFRINGEMENT - Car 1 - Exceeded track limits x4",
+   "subject": "INFRINGEMENT - Car 1 - Exceeded track limits x4",
+   "category": "stewards",
+   "url": "https://www.fia.com/system/files/decision-document/2026_yas_marina_event_-_infringement_-_car_1_-_exceeded_track_limits_x4.pdf",
+   "published": "2026-12-05T17:56",
+   "recalled": false,
+   "cars": [
+    1
+   ],
+   "type": "Infringement",
+   "details": {
+    "no_driver": "1 - Freddie Slater",
+    "competitor": "Invicta Racing",
+    "time": "16:45",
+    "session": "Race 1",
+    "fact": "Car 1 (Slater) exceeded track limits on 4 separate occasions.",
+    "infringement": "Breach of Article 27.3 of the FIA Formula 2 Sporting Regulations.",
+    "decision": "Five seconds (5) time penalty in accordance with Article 39.3 (a) of the FIA F2 Sporting Regulations. No driver penalty points are associated with this infringement.",
+    "reason": "The Stewards received a report from the Race Director and reviewed video footage. Having considered the matter extensively, the Stewards determined that Car 1 exceeded track limits on 4 separate occasions and therefore penalised him accordingly.",
+    "from": "The Stewards",
+    "drivers": [
+     {
+      "car": 1,
+      "name": "Freddie Slater"
+     }
+    ],
+    "refs": [
+     42
+    ],
+    "tags": [
+     "5s time penalty"
+    ],
+    "outcome": "penalty"
+   },
+   "published_local": "2026-12-05T20:56"
+  },
+  {
+   "num": 41,
+   "title": "Doc 41 - DECISION - Car 5 - alleged incident with Car 9 at Turn 12",
+   "subject": "DECISION - Car 5 - alleged incident with Car 9 at Turn 12",
+   "category": "stewards",
+   "url": "https://www.fia.com/system/files/decision-document/2026_yas_marina_event_-_decision_-_car_5_-_alleged_incident_with_car_9_at_turn_12.pdf",
+   "published": "2026-12-05T17:48",
+   "recalled": false,
+   "cars": [
+    5,
+    9
+   ],
+   "type": "Decision",
+   "details": {
+    "no_driver": "5 - Noel Leon",
+    "competitor": "Campos Racing",
+    "time": "16:55",
+    "session": "Race 1",
+    "fact": "Car 9 (Mini) and Car 5 (Leon) had an incident at Turn 12 - allegedly involving being forced off track and subsequently leaving the track and gaining lasting advantage.",
+    "infringement": "Alleged breach of Appendix L Chapter IV, Article 2 (b) and 2 (c) of the FIA International Sporting Code.",
+    "decision": "No further action.",
+    "reason": "The Stewards examined video evidence of the alleged incident. The Stewards summoned (Documents 33 and 34) and heard the Drivers of Cars 9 (Mini) and 5 (Leon) and their respective team representatives. Approaching Turn 12, Car 5 attempted an overtaking manoeuvre on the inside of Car 9. The Driver of Car 9 was aware of the manoeuvre as he commenced his normal turn-in towards the apex. Car 5 did not have its front axle alongside the mirror of Car 9 prior to and at the apex of Turn 12 and had begun to back out of the manoeuvre. The Driver of Car 9, recognising the proximity of Car 5, took avoiding action and consequently left the track on the outside of Turn 12. There was no contact between the two cars. Having assessed the manner in which the overtaking manoeuvre was undertaken, the Stewards determined that Car 5 had not established priority in accordance with the Driving Standards Guidelines but had appropriately elected to back out of the manoeuvre. Car 5 subsequently afforded Car 9 sufficient room to safely rejoin the track before Turn 13. Both cars were then overtaken by Car 7 on the approach to Turn 13. Having considered the entire sequence of events, the Stewards determined that Car 9 had a justifiable reason for leaving the track and that no lasting advantage had been gained as a consequence of doing so. The Stewards considered this to be an example of close racing in which both Drivers took appropriate action to avoid contact and determined that no breach of the regulations had occurred. Consequently, the Stewards decide to take no further action.",
+    "from": "The Stewards",
+    "drivers": [
+     {
+      "car": 5,
+      "name": "Noel Leon"
+     }
+    ],
+    "refs": [
+     33,
+     41
+    ],
+    "tags": [
+     "No further action"
+    ],
+    "outcome": "nfa"
+   },
+   "related": [
+    33
+   ],
+   "published_local": "2026-12-05T20:48"
+  },
+  {
+   "num": 40,
+   "title": "Doc 40 - DECISION - Car 9 - alleged incident with Car 5 at Turn 12",
+   "subject": "DECISION - Car 9 - alleged incident with Car 5 at Turn 12",
+   "category": "stewards",
+   "url": "https://www.fia.com/system/files/decision-document/2026_yas_marina_event_-_decision_-_car_9_-_alleged_incident_with_car_5_at_turn_12.pdf",
+   "published": "2026-12-05T17:46",
+   "recalled": false,
+   "cars": [
+    5,
+    9
+   ],
+   "type": "Decision",
+   "details": {
+    "no_driver": "9 - Gabriele Mini",
+    "competitor": "MP Motorsport",
+    "time": "16:55",
+    "session": "Race 1",
+    "fact": "Car 9 (Mini) and Car 5 (Leon) had an incident at Turn 12 - allegedly involving being forced off track and subsequently leaving the track and gaining lasting advantage.",
+    "infringement": "Alleged breach of Appendix L Chapter IV, Article 2 (b) and 2 (c) of the FIA International Sporting Code.",
+    "decision": "No further action.",
+    "reason": "The Stewards examined video evidence of the alleged incident. The Stewards summoned (Documents 33 and 34) and heard the Drivers of Cars 9 (Mini) and 5 (Leon) and their respective team representatives. Approaching Turn 12, Car 5 attempted an overtaking manoeuvre on the inside of Car 9. The Driver of Car 9 was aware of the manoeuvre as he commenced his normal turn-in towards the apex. Car 5 did not have its front axle alongside the mirror of Car 9 prior to and at the apex of Turn 12 and had begun to back out of the manoeuvre. The Driver of Car 9, recognising the proximity of Car 5, took avoiding action and consequently left the track on the outside of Turn 12. There was no contact between the two cars. Having assessed the manner in which the overtaking manoeuvre was undertaken, the Stewards determined that Car 5 had not established priority in accordance with the Driving Standards Guidelines but had appropriately elected to back out of the manoeuvre. Car 5 subsequently afforded Car 9 sufficient room to safely rejoin the track before Turn 13. Both cars were then overtaken by Car 7 on the approach to Turn 13. Having considered the entire sequence of events, the Stewards determined that Car 9 had a justifiable reason for leaving the track and that no lasting advantage had been gained as a consequence of doing so. The Stewards considered this to be an example of close racing in which both Drivers took appropriate action to avoid contact and determined that no breach of the regulations had occurred. Consequently, the Stewards decide to take no further action.",
+    "from": "The Stewards",
+    "drivers": [
+     {
+      "car": 9,
+      "name": "Gabriele Mini"
+     }
+    ],
+    "refs": [
+     33,
+     40
+    ],
+    "tags": [
+     "No further action"
+    ],
+    "outcome": "nfa"
+   },
+   "related": [
+    33
+   ],
+   "published_local": "2026-12-05T20:46"
+  },
+  {
+   "num": 39,
+   "title": "Doc 39 - DECISION - Car 5 - allegedly overtook Car 9 off track at T9",
+   "subject": "DECISION - Car 5 - allegedly overtook Car 9 off track at T9",
+   "category": "stewards",
+   "url": "https://www.fia.com/system/files/decision-document/2026_yas_marina_event_-_decision_-_car_5_-_allegedly_overtook_car_9_off_track_at_t9.pdf",
+   "published": "2026-12-05T17:41",
+   "recalled": false,
+   "cars": [
+    5,
+    9
+   ],
+   "type": "Decision",
+   "details": {
+    "no_driver": "5 - Noel Leon",
+    "competitor": "Campos Racing",
+    "time": "16:53",
+    "session": "Race 1",
+    "fact": "Car 5 (Leon) was alleged to have overtaken Car 9 (Mini) off track at Turn 9.",
+    "infringement": "Alleged breach of Article 27.3 of the FIA Formula 2 Sporting Regulations.",
+    "decision": "No further action.",
+    "reason": "The Stewards summoned (Documents 31 & 32) and heard the Drivers of Car 5 (Leon) and Car 9 (Mini) and the team representatives. They examined video evidence and onboard footage. Car 5 attempted an overtaking manoeuvre on the outside of Car 9 on Lap 21 at Turn 9, which is a double-apex corner. Taking into consideration the particular characteristics of the corner and Section B of the Driving Standards Guidelines concerning corners with multiple apexes, the Stewards determined that Car 5 was undertaking a legitimate overtaking manoeuvre and was entitled to racing room. Car 9 was defending its position and took a different line through the corner. As there was insufficient room for Car 5 to negotiate the corner alongside Car 9, minor contact occurred between the two cars. As a consequence of the contact, Car 5 left the track and subsequently rejoined ahead of Car 9. The Stewards determined that both Drivers contributed to the incident but that neither Driver was wholly or predominantly to blame for the contact. In considering whether Car 5 gained a lasting advantage by leaving the track, the Stewards assessed the entire sequence of events. The Stewards considered that Car 5 leaving the track and rejoining ahead of Car 9 was a direct consequence of the contact during a legitimate overtaking manoeuvre and were not satisfied that Car 5 had obtained a lasting advantage attributable to leaving the track. Taking into account the particular characteristics of Turn 9 and the specific circumstances of the incident, the Stewards decide to take no further action.",
+    "from": "The Stewards",
+    "drivers": [
+     {
+      "car": 5,
+      "name": "Noel Leon"
+     }
+    ],
+    "refs": [
+     31,
+     39
+    ],
+    "tags": [
+     "No further action"
+    ],
+    "outcome": "nfa"
+   },
+   "related": [
+    31
+   ],
+   "published_local": "2026-12-05T20:41"
+  },
+  {
+   "num": 38,
+   "title": "Doc 38 - DECISION - Car 2 - alleged incident with Car 15 at Turn 7",
+   "subject": "DECISION - Car 2 - alleged incident with Car 15 at Turn 7",
+   "category": "stewards",
+   "url": "https://www.fia.com/system/files/decision-document/2026_yas_marina_event_-_decision_-_car_2_-_alleged_incident_with_car_15_at_turn_7.pdf",
+   "published": "2026-12-05T17:29",
+   "recalled": false,
+   "cars": [
+    2,
+    15
+   ],
+   "type": "Decision",
+   "details": {
+    "no_driver": "2 - Joshua Durksen",
+    "competitor": "Invicta Racing",
+    "time": "16:36",
+    "session": "Race 1",
+    "fact": "Car 15 (Dunne) and Car 2 (Durksen) had an incident at Turn 7 - allegedly involving being forced off track and subsequently leaving the track and gaining lasting advantage.",
+    "infringement": "Alleged breach of Appendix L Chapter IV, Article 2 (b) and 2 (c) of the FIA International Sporting Code.",
+    "decision": "No further action.",
+    "reason": "The Stewards summoned (Documents 29 & 30) and heard the Drivers of Car 15 (Dunne) and Car 2 (Durksen) and the team representatives. They examined video footage and onboard evidence. Car 15 was following closely behind Cars 1 and 2, with Car 2 leading the group. Having overtaken Car 1 around the outside of Turn 6, the Driver of Car 15 was presented with an opportunity to overtake Car 2 on the inside of Turn 7. Car 15 was fully alongside Car 2 prior to and at the apex of Turn 7. On the exit of Turn 7, Car 15 used the full width of the track, resulting in Car 2, which by then was behind Car 15, being forced off the track. Car 2 maintained momentum whilst off the track and was subsequently able to regain the position from Car 15 at Turn 9. The Driver of Car 2 considered Turns 6 and 7 to constitute a chicane and, having established priority at Turn 6, believed that he was entitled to racing room on the exit of Turn 7. The Driver of Car 15 considered Turn 7 to be a separate corner and, having established priority in accordance with the Driving Standards Guidelines for an overtaking manoeuvre on the inside, believed that he was entitled to use the full width of the track on exit. The Stewards considered that there was merit in the arguments presented by both Drivers. Section C of the Driving Standards Guidelines provides that, whilst priority will generally be given to the first element of a combination of corners, the guidelines for overtaking may apply to each individual element and the sequence of corners should be considered holistically. Having considered the entire sequence of events, including Car 2 regaining the position at Turn 9, and recognising the ambiguity as to which car had priority at Turn 7 in these particular circumstances, the Stewards determined that neither Driver had committed a breach warranting the imposition of a penalty. Consequently, the Stewards decide to take no further action.",
+    "from": "The Stewards",
+    "drivers": [
+     {
+      "car": 2,
+      "name": "Joshua Durksen"
+     }
+    ],
+    "refs": [
+     29,
+     38
+    ],
+    "tags": [
+     "No further action"
+    ],
+    "outcome": "nfa"
+   },
+   "related": [
+    29
+   ],
+   "published_local": "2026-12-05T20:29"
+  },
+  {
+   "num": 37,
+   "title": "Doc 37 - DECISION - Car 15 - alleged incident with Car 2 at Turn 7",
+   "subject": "DECISION - Car 15 - alleged incident with Car 2 at Turn 7",
+   "category": "stewards",
+   "url": "https://www.fia.com/system/files/decision-document/2026_yas_marina_event_-_decision_-_car_15_-_alleged_incident_with_car_2_at_turn_7.pdf",
+   "published": "2026-12-05T17:29",
+   "recalled": false,
+   "cars": [
+    2,
+    15
+   ],
+   "type": "Decision",
+   "details": {
+    "no_driver": "15 - Alex Dunne",
+    "competitor": "Rodin Motorsport",
+    "time": "16:36",
+    "session": "Race 1",
+    "fact": "Car 15 (Dunne) and Car 2 (Durksen) had an incident at Turn 7 - allegedly involving being forced off track and subsequently leaving the track and gaining lasting advantage.",
+    "infringement": "Alleged breach of Appendix L Chapter IV, Article 2 (b) and 2 (c) of the FIA International Sporting Code.",
+    "decision": "No further action.",
+    "reason": "The Stewards summoned (Documents 29 & 30) and heard the Drivers of Car 15 (Dunne) and Car 2 (Durksen) and the team representatives. They examined video footage and onboard evidence. Car 15 was following closely behind Cars 1 and 2, with Car 2 leading the group. Having overtaken Car 1 around the outside of Turn 6, the Driver of Car 15 was presented with an opportunity to overtake Car 2 on the inside of Turn 7. Car 15 was fully alongside Car 2 prior to and at the apex of Turn 7. On the exit of Turn 7, Car 15 used the full width of the track, resulting in Car 2, which by then was behind Car 15, being forced off the track. Car 2 maintained momentum whilst off the track and was subsequently able to regain the position from Car 15 at Turn 9. The Driver of Car 2 considered Turns 6 and 7 to constitute a chicane and, having established priority at Turn 6, believed that he was entitled to racing room on the exit of Turn 7. The Driver of Car 15 considered Turn 7 to be a separate corner and, having established priority in accordance with the Driving Standards Guidelines for an overtaking manoeuvre on the inside, believed that he was entitled to use the full width of the track on exit. The Stewards considered that there was merit in the arguments presented by both Drivers. Section C of the Driving Standards Guidelines provides that, whilst priority will generally be given to the first element of a combination of corners, the guidelines for overtaking may apply to each individual element and the sequence of corners should be considered holistically. Having considered the entire sequence of events, including Car 2 regaining the position at Turn 9, and recognising the ambiguity as to which car had priority at Turn 7 in these particular circumstances, the Stewards determined that neither Driver had committed a breach warranting the imposition of a penalty. Consequently, the Stewards decide to take no further action.",
+    "from": "The Stewards",
+    "drivers": [
+     {
+      "car": 15,
+      "name": "Alex Dunne"
+     }
+    ],
+    "refs": [
+     29,
+     37
+    ],
+    "tags": [
+     "No further action"
+    ],
+    "outcome": "nfa"
+   },
+   "related": [
+    29
+   ],
+   "published_local": "2026-12-05T20:29"
+  },
+  {
+   "num": 36,
+   "title": "Doc 36 - INFRINGEMENT - Car 8 - moved before start lights extinguished",
+   "subject": "INFRINGEMENT - Car 8 - moved before start lights extinguished",
+   "category": "stewards",
+   "url": "https://www.fia.com/system/files/decision-document/2026_yas_marina_event_-_infringement_-_car_8_-_moved_before_start_lights_extinguished.pdf",
+   "published": "2026-12-05T17:27",
+   "recalled": false,
+   "cars": [
+    8
+   ],
+   "type": "Infringement",
+   "details": {
+    "no_driver": "8 - Sebastian Montoya",
+    "competitor": "DAMS Lucas Oil",
+    "time": "16:18",
+    "session": "Race 1",
+    "fact": "Car 8 (Montoya) moved prior to the race start.",
+    "infringement": "Breach of Article 37.15 (a) of the FIA Formula 2 Sporting Regulations.",
+    "decision": "Five seconds (5) time penalty in accordance with Article 39.3 (a) of the FIA F2 Sporting Regulations. No driver penalty points are associated with this infringement.",
+    "reason": "The Stewards examined video evidence and telemetry data. The Stewards summoned (Document 28) and heard the Driver of Car 8 (Montoya) and the team representative. Having considered the evidence, the Stewards determined that Car 8 moved after the third red light was illuminated and before the start signal was given, thereby failing to remain stationary during the period prescribed by Article 37.15(a) of the Sporting Regulations. Taking into consideration that the movement was minimal, the Stewards determined that the least severe of the penalties prescribed by Article 37.15 was appropriate.",
+    "from": "The Stewards",
+    "drivers": [
+     {
+      "car": 8,
+      "name": "Sebastian Montoya"
+     }
+    ],
+    "refs": [
+     28,
+     36
+    ],
+    "tags": [
+     "5s time penalty"
+    ],
+    "outcome": "penalty"
+   },
+   "related": [
+    28
+   ],
+   "published_local": "2026-12-05T20:27"
+  },
+  {
+   "num": 35,
+   "title": "Doc 35 - Technical Report 3",
+   "subject": "Technical Report 3",
+   "category": "technical",
+   "url": "https://www.fia.com/system/files/decision-document/2026_yas_marina_event_-_technical_report_3.pdf",
+   "published": "2026-12-05T16:43",
+   "recalled": false,
+   "cars": [],
+   "published_local": "2026-12-05T19:43"
+  },
+  {
+   "num": 34,
+   "title": "Doc 34 - SUMMONS - Car 5 - alleged incident with Car 9 at Turn 12",
+   "subject": "SUMMONS - Car 5 - alleged incident with Car 9 at Turn 12",
+   "category": "stewards",
+   "url": "https://www.fia.com/system/files/decision-document/2026_yas_marina_event_-_summons_-_car_5_-_alleged_incident_with_car_9_at_turn_12.pdf",
+   "published": "2026-12-05T15:49",
+   "recalled": false,
+   "cars": [
+    5,
+    9
+   ],
+   "type": "Summons",
+   "details": {
+    "no_driver": "5 - Noel Leon",
+    "reason": "Alleged breach of Appendix L Chapter IV Article 2 of the FIA ISC - alleged incident involving Car 9 and Car 5 at Turn 12 in Race 1.",
+    "from": "The Stewards",
+    "competitor": "Campos Racing",
+    "drivers": [
+     {
+      "car": 5,
+      "name": "Noel Leon"
+     }
+    ],
+    "refs": [
+     34
+    ]
+   },
+   "published_local": "2026-12-05T18:49"
+  },
+  {
+   "num": 33,
+   "title": "Doc 33 - SUMMONS - Car 9 - alleged incident with Car 5 at Turn 12",
+   "subject": "SUMMONS - Car 9 - alleged incident with Car 5 at Turn 12",
+   "category": "stewards",
+   "url": "https://www.fia.com/system/files/decision-document/2026_yas_marina_event_-_summons_-_car_9_-_alleged_incident_with_car_5_at_turn_12.pdf",
+   "published": "2026-12-05T15:49",
+   "recalled": false,
+   "cars": [
+    5,
+    9
+   ],
+   "type": "Summons",
+   "details": {
+    "no_driver": "9 - Gabriele Mini",
+    "reason": "Alleged breach of Appendix L Chapter IV Article 2 of the FIA ISC - alleged incident involving Car 9 and Car 5 at Turn 12 in Race 1.",
+    "from": "The Stewards",
+    "competitor": "MP Motorsport",
+    "drivers": [
+     {
+      "car": 9,
+      "name": "Gabriele Mini"
+     }
+    ],
+    "refs": [
+     33
+    ]
+   },
+   "related": [
+    40,
+    41
+   ],
+   "published_local": "2026-12-05T18:49"
+  },
+  {
+   "num": 32,
+   "title": "Doc 32 - SUMMONS - Car 9 allegedly overtaken by Car 5 off track",
+   "subject": "SUMMONS - Car 9 allegedly overtaken by Car 5 off track",
+   "category": "stewards",
+   "url": "https://www.fia.com/system/files/decision-document/2026_yas_marina_event_-_summons_-_car_9_allegedly_overtaken_by_car_5_off_track.pdf",
+   "published": "2026-12-05T15:46",
+   "recalled": false,
+   "cars": [
+    5,
+    9
+   ],
+   "type": "Summons",
+   "details": {
+    "no_driver": "9 - Gabriele Mini",
+    "reason": "Alleged breach of Article 27.3 of the FIA F2 Sporting Regulations - Car 5 allegedly overtook Car 9 off track at Turn 9 at 16:53 in Race 1.",
+    "from": "The Stewards",
+    "competitor": "MP Motorsport",
+    "drivers": [
+     {
+      "car": 9,
+      "name": "Gabriele Mini"
+     }
+    ],
+    "refs": [
+     32
+    ]
+   },
+   "published_local": "2026-12-05T18:46"
+  },
+  {
+   "num": 31,
+   "title": "Doc 31 - SUMMONS - Car 5 allegedly overtook Car 9 off track",
+   "subject": "SUMMONS - Car 5 allegedly overtook Car 9 off track",
+   "category": "stewards",
+   "url": "https://www.fia.com/system/files/decision-document/2026_yas_marina_event_-_summons_-_car_5_allegedly_overtook_car_9_off_track.pdf",
+   "published": "2026-12-05T15:45",
+   "recalled": false,
+   "cars": [
+    5,
+    9
+   ],
+   "type": "Summons",
+   "details": {
+    "no_driver": "5 - Noel Leon",
+    "reason": "Alleged breach of Article 27.3 of the FIA F2 Sporting Regulations - Car 5 allegedly overtook Car 9 off track at Turn 9 at 16:53 in Race 1.",
+    "from": "The Stewards",
+    "competitor": "Campos Racing",
+    "drivers": [
+     {
+      "car": 5,
+      "name": "Noel Leon"
+     }
+    ],
+    "refs": [
+     31
+    ]
+   },
+   "related": [
+    39
+   ],
+   "published_local": "2026-12-05T18:45"
+  },
+  {
+   "num": 30,
+   "title": "Doc 30 - SUMMONS - Car 2 - alleged incident with Car 15 at Turn 7",
+   "subject": "SUMMONS - Car 2 - alleged incident with Car 15 at Turn 7",
+   "category": "stewards",
+   "url": "https://www.fia.com/system/files/decision-document/2026_yas_marina_event_-_summons_-_car_2_-_alleged_incident_with_car_15_at_turn_7.pdf",
+   "published": "2026-12-05T15:42",
+   "recalled": false,
+   "cars": [
+    2,
+    15
+   ],
+   "type": "Summons",
+   "details": {
+    "no_driver": "2 - Joshua Durksen",
+    "reason": "Alleged breach of Appendix L Chapter IV Article 2 of the FIA ISC - alleged incident involving Car 15 and Car 2 at Turn 7 in Race 1.",
+    "from": "The Stewards",
+    "competitor": "Invicta Racing",
+    "drivers": [
+     {
+      "car": 2,
+      "name": "Joshua Durksen"
+     }
+    ],
+    "refs": [
+     30
+    ]
+   },
+   "published_local": "2026-12-05T18:42"
+  },
+  {
+   "num": 29,
+   "title": "Doc 29 - SUMMONS - Car 15 - alleged incident with Car 2 at Turn 7",
+   "subject": "SUMMONS - Car 15 - alleged incident with Car 2 at Turn 7",
+   "category": "stewards",
+   "url": "https://www.fia.com/system/files/decision-document/2026_yas_marina_event_-_summons_-_car_15_-_alleged_incident_with_car_2_at_turn_7.pdf",
+   "published": "2026-12-05T15:41",
+   "recalled": false,
+   "cars": [
+    2,
+    15
+   ],
+   "type": "Summons",
+   "details": {
+    "no_driver": "15 - Alex Dunne",
+    "reason": "Alleged breach of Appendix L Chapter IV Article 2 of the FIA ISC - alleged incident involving Car 15 and Car 2 at Turn 7 in Race 1.",
+    "from": "The Stewards",
+    "competitor": "Rodin Motorsport",
+    "drivers": [
+     {
+      "car": 15,
+      "name": "Alex Dunne"
+     }
+    ],
+    "refs": [
+     29
+    ]
+   },
+   "related": [
+    37,
+    38
+   ],
+   "published_local": "2026-12-05T18:41"
+  },
+  {
+   "num": 28,
+   "title": "Doc 28 - SUMMONS - Car 8 - allegedly moved before start signal extinguished",
+   "subject": "SUMMONS - Car 8 - allegedly moved before start signal extinguished",
+   "category": "stewards",
+   "url": "https://www.fia.com/system/files/decision-document/2026_yas_marina_event_-_summons_-_car_8_-_allegedly_moved_before_start_signal_extinguished.pdf",
+   "published": "2026-12-05T15:37",
+   "recalled": false,
+   "cars": [
+    8
+   ],
+   "type": "Summons",
+   "details": {
+    "no_driver": "8 - Sebastian Montoya",
+    "reason": "Alleged breach of Article 37.15 (a) of the FIA F2 Sporting Regulations - Car 8 allegedly moved at the race start before the start signal was extinguished.",
+    "from": "The Stewards",
+    "competitor": "DAMS Lucas Oil",
+    "drivers": [
+     {
+      "car": 8,
+      "name": "Sebastian Montoya"
+     }
+    ],
+    "refs": [
+     28
+    ]
+   },
+   "related": [
+    36
+   ],
+   "published_local": "2026-12-05T18:37"
+  },
   {
    "num": 27,
    "title": "Doc 27 - F2 Race 1 (Sprint) - provisional classification",
