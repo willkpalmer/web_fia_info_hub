@@ -3,11 +3,11 @@
   "slug": "abu-dhabi-grand-prix",
   "name": "Abu Dhabi Grand Prix",
   "fia_url": "https://www.fia.com/documents/championships/fia-formula-one-world-championship-14/season/season-2026-2072/event/Abu%20Dhabi%20Grand%20Prix",
-  "doc_count": 44,
+  "doc_count": 46,
   "first_published": "2026-12-02T11:01",
-  "last_published": "2026-12-05T19:36",
+  "last_published": "2026-12-06T10:28",
   "first_local": "2026-12-02T14:01",
-  "last_local": "2026-12-05T22:36",
+  "last_local": "2026-12-06T13:28",
   "utc_offset_min": 240,
   "tz_source": "pdf",
   "sessions": [
@@ -58,15 +58,37 @@
    "lon": 54.6031
   },
   "counts": {
+   "race_director": 11,
    "results": 6,
    "technical": 9,
    "stewards": 17,
-   "race_director": 9,
    "admin": 3
   }
  },
  "season": "Season 2026",
  "documents": [
+  {
+   "num": 46,
+   "title": "Doc 46 - Post-Race Procedure",
+   "subject": "Post-Race Procedure",
+   "category": "race_director",
+   "url": "https://www.fia.com/system/files/decision-document/2026_abu_dhabi_grand_prix_-_post-race_procedure.pdf",
+   "published": "2026-12-06T10:28",
+   "recalled": false,
+   "cars": [],
+   "published_local": "2026-12-06T13:28"
+  },
+  {
+   "num": 45,
+   "title": "Doc 45 - Pre-Race Procedure",
+   "subject": "Pre-Race Procedure",
+   "category": "race_director",
+   "url": "https://www.fia.com/system/files/decision-document/2026_abu_dhabi_grand_prix_-_pre-race_procedure.pdf",
+   "published": "2026-12-06T10:24",
+   "recalled": false,
+   "cars": [],
+   "published_local": "2026-12-06T13:24"
+  },
   {
    "num": 44,
    "title": "Doc 44 - Provisional Starting Grid",

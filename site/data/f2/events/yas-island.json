@@ -3,11 +3,11 @@
   "slug": "yas-island",
   "name": "Yas Island",
   "fia_url": "https://www.fia.com/documents/championships/formula-2-championship-44/season/season-2026-2072/event/Yas%20Island",
-  "doc_count": 53,
+  "doc_count": 54,
   "first_published": "2026-12-03T07:16",
-  "last_published": "2026-12-05T18:25",
+  "last_published": "2026-12-06T09:15",
   "first_local": "2026-12-03T10:16",
-  "last_local": "2026-12-05T21:25",
+  "last_local": "2026-12-06T12:15",
   "utc_offset_min": 240,
   "tz_source": "pdf",
   "sessions": [
@@ -50,7 +50,7 @@
    "lon": 54.6031
   },
   "counts": {
-   "results": 9,
+   "results": 10,
    "stewards": 32,
    "technical": 4,
    "race_director": 4,
@@ -59,6 +59,17 @@
  },
  "season": "Season 2026",
  "documents": [
+  {
+   "num": 54,
+   "title": "Doc 54 - F2 Race 2 (Feature) - final grid",
+   "subject": "F2 Race 2 (Feature) - final grid",
+   "category": "results",
+   "url": "https://www.fia.com/system/files/decision-document/2026_yas_marina_event_-_f2_race_2_feature_-_final_grid.pdf",
+   "published": "2026-12-06T09:15",
+   "recalled": false,
+   "cars": [],
+   "published_local": "2026-12-06T12:15"
+  },
   {
    "num": 53,
    "title": "Doc 53 - F2 Race 2 (Feature) - provisional grid",
