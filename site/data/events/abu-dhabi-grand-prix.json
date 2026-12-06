@@ -3,11 +3,11 @@
   "slug": "abu-dhabi-grand-prix",
   "name": "Abu Dhabi Grand Prix",
   "fia_url": "https://www.fia.com/documents/championships/fia-formula-one-world-championship-14/season/season-2026-2072/event/Abu%20Dhabi%20Grand%20Prix",
-  "doc_count": 59,
+  "doc_count": 61,
   "first_published": "2026-12-02T11:01",
-  "last_published": "2026-12-06T18:22",
+  "last_published": "2026-12-06T18:35",
   "first_local": "2026-12-02T14:01",
-  "last_local": "2026-12-06T21:22",
+  "last_local": "2026-12-06T21:35",
   "utc_offset_min": 240,
   "tz_source": "pdf",
   "sessions": [
@@ -58,7 +58,7 @@
    "lon": 54.6031
   },
   "counts": {
-   "stewards": 26,
+   "stewards": 28,
    "technical": 11,
    "results": 8,
    "race_director": 11,
@@ -67,6 +67,173 @@
  },
  "season": "Season 2026",
  "documents": [
+  {
+   "num": 62,
+   "title": "Doc 62 - Infringement - Car 1 - Leaving the track and gaining an advantage",
+   "subject": "Infringement - Car 1 - Leaving the track and gaining an advantage",
+   "category": "stewards",
+   "url": "https://www.fia.com/system/files/decision-document/2026_abu_dhabi_grand_prix_-_infringement_-_car_1_-_leaving_the_track_and_gaining_an_advantage.pdf",
+   "published": "2026-12-06T18:35",
+   "recalled": false,
+   "cars": [
+    1
+   ],
+   "type": "Infringement",
+   "details": {
+    "no_driver": "1 - Lando Norris",
+    "competitor": "McLaren Mastercard F1 Team",
+    "time": "18:29",
+    "session": "Race",
+    "fact": "Car 1 left the track at Turn 6 at 18:29, while defending a position and gained a lasting advantage.",
+    "infringement": "Breach of Article B1.8.6 of the FIA F1 Regulations.",
+    "decision": "5 second time penalty.",
+    "reason": "The Stewards heard from the driver of Car 1 (Lando Norris), the driver of Car 63 (George Russell), team representatives and reviewed positioning/marshalling system data, video, timing, telemetry, team radio and in-car video evidence. On the approach to turn 6, the driver of Car 63 was closing on Car 1, and the front axle of Car 63 was ahead of the mirror of Car 1 prior to and at the apex. Car 63 was able to complete what amounted to an overtake, within the track limits and taking an acceptable racing line considering the overtake. Under the Driving Standards Guidelines we determined this to be a legitimate overtake by Car 63. Car 1 left the track, the driver stating that in view of the Constructors Championship position, this was done to avoid a collision with Car 63. The Stewards accept this evidence as fact. Car 1 then rejoined the track and at that point was 1.1 seconds ahead of Car 63. The driver of Car 1 asked his team if he should give the position back. He was advised to stay in front of Car 63. Over the next seven corners he reduced throttle and the gap reduced to 0.3 seconds. The driver of Car 1 stated that he considered by doing this he had given back the advantage he had gained by leaving the track. Car 63 then overtook Car 1 on the next lap. However this overtake was not done as a result of Car 1 conceding the position – it was a move that was done under racing/defending conditions. Notwithstanding that the driver of Car 1 reduced the gap from 1.1 seconds to 0.3 seconds over the next seven corners, the fact remains that a legitimate overtake was executed by Car 63 and therefore Car 63 would have been in front of Car 1 had Car 1 not left the track. Unfortunately, this means that the driver of Car 1 left the track, rejoined (safely) but in doing so, gained a lasting advantage. We understand that the driver of Car 1 felt he needed to leave the track in order to avoid a collision but as has been advised this year, a driver who leaves the track whilst defending, should generally concede the position. Therefore in this case, a breach of the regulations has occurred. The standard penalty is mitigated to 5 seconds in view of the fact that the driver of Car 1 did attempt to give back part of the advantage he had gained (i.e. the time advantage) but not the position advantage.",
+    "from": "The Stewards",
+    "drivers": [
+     {
+      "car": 1,
+      "name": "Lando Norris"
+     }
+    ],
+    "refs": [
+     57,
+     62
+    ],
+    "tags": [
+     "5s time penalty"
+    ],
+    "outcome": "penalty"
+   },
+   "related": [
+    57
+   ],
+   "published_local": "2026-12-06T21:35"
+  },
+  {
+   "num": 61,
+   "title": "Doc 61 - Infringement - Race Deleted Lap Times",
+   "subject": "Infringement - Race Deleted Lap Times",
+   "category": "stewards",
+   "url": "https://www.fia.com/system/files/decision-document/2026_abu_dhabi_grand_prix_-_infringement_-_race_deleted_lap_times.pdf",
+   "published": "2026-12-06T18:30",
+   "recalled": false,
+   "cars": [],
+   "type": "Infringement",
+   "details": {
+    "session": "Race",
+    "fact": "The F1 Cars below did not use the track at turns 1, 4 and 7.",
+    "infringement": "Breach of Appendix L Chapter IV Article 2 c) of the FIA International Sporting Code and Article B1.8.6 of the FIA F1 Regulations.",
+    "decision": "Deletion of the lap times shown in accordance with Article 12.4.1.e of the FIA International Sporting Code.",
+    "from": "The Stewards",
+    "table_rows": {
+     "30": 4,
+     "3": 3,
+     "23": 4,
+     "55": 1,
+     "5": 1,
+     "16": 2,
+     "1": 5,
+     "18": 4,
+     "44": 3,
+     "87": 1,
+     "10": 1,
+     "43": 2,
+     "6": 2,
+     "81": 2,
+     "63": 3,
+     "12": 1,
+     "51": 2,
+     "27": 1,
+     "11": 1
+    },
+    "drivers": [
+     {
+      "car": 30,
+      "name": "Liam Lawson"
+     },
+     {
+      "car": 3,
+      "name": "Max Verstappen"
+     },
+     {
+      "car": 23,
+      "name": "Alexander Albon"
+     },
+     {
+      "car": 55,
+      "name": "Carlos Sainz"
+     },
+     {
+      "car": 5,
+      "name": "Gabriel Bortoleto"
+     },
+     {
+      "car": 16,
+      "name": "Charles Leclerc"
+     },
+     {
+      "car": 1,
+      "name": "Lando Norris"
+     },
+     {
+      "car": 18,
+      "name": "Lance Stroll"
+     },
+     {
+      "car": 44,
+      "name": "Lewis Hamilton"
+     },
+     {
+      "car": 87,
+      "name": "Oliver Bearman"
+     },
+     {
+      "car": 10,
+      "name": "Pierre Gasly"
+     },
+     {
+      "car": 43,
+      "name": "Franco Colapinto"
+     },
+     {
+      "car": 6,
+      "name": "Isack Hadjar"
+     },
+     {
+      "car": 81,
+      "name": "Oscar Piastri"
+     },
+     {
+      "car": 63,
+      "name": "George Russell"
+     },
+     {
+      "car": 12,
+      "name": "Kimi Antonelli"
+     },
+     {
+      "car": 51,
+      "name": "Rafael Camara"
+     },
+     {
+      "car": 27,
+      "name": "Nico Hulkenberg"
+     },
+     {
+      "car": 11,
+      "name": "Sergio Perez"
+     }
+    ],
+    "refs": [
+     61
+    ],
+    "tags": [
+     "Lap time deleted"
+    ],
+    "outcome": "deleted"
+   },
+   "published_local": "2026-12-06T21:30"
+  },
   {
    "num": 60,
    "title": "Doc 60 - Decision - Car 51 - Alleged failing to follow Race Directors Instructions - Practice Starts",
@@ -179,6 +346,9 @@
      57
     ]
    },
+   "related": [
+    62
+   ],
    "published_local": "2026-12-06T19:02"
   },
   {
