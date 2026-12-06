@@ -4,6 +4,207 @@
   {
    "event": "Abu Dhabi Grand Prix",
    "event_slug": "abu-dhabi-grand-prix",
+   "num": 53,
+   "title": "Doc 53 - Infringement - Car 23 - Leaving the track multiple times",
+   "subject": "Infringement - Car 23 - Leaving the track multiple times",
+   "category": "stewards",
+   "url": "https://www.fia.com/system/files/decision-document/2026_abu_dhabi_grand_prix_-_infringement_-_car_23_-_leaving_the_track_multiple_times.pdf",
+   "published": "2026-12-06T15:40",
+   "recalled": false,
+   "cars": [
+    23
+   ],
+   "type": "Infringement",
+   "details": {
+    "no_driver": "23 - Alexander Albon",
+    "competitor": "Atlassian Williams F1 Team",
+    "time": "18:07",
+    "session": "Race",
+    "fact": "Car 23 left the track four times without a justifiable reason.",
+    "infringement": "Breach of Article B1.8.6 of the FIA F1 Regulations.",
+    "decision": "5 second time penalty.",
+    "reason": "The Stewards reviewed video evidence. After leaving the track on the third occasion the driver was shown the Black and White flag, and in accordance with the penalty guidelines, leaving the track without a justifiable reason the fourth time incurs a 5 second penalty.",
+    "from": "The Stewards",
+    "drivers": [
+     {
+      "car": 23,
+      "name": "Alexander Albon"
+     }
+    ],
+    "refs": [
+     53
+    ],
+    "tags": [
+     "5s time penalty"
+    ],
+    "outcome": "penalty"
+   },
+   "published_local": "2026-12-06T18:40"
+  },
+  {
+   "event": "Abu Dhabi Grand Prix",
+   "event_slug": "abu-dhabi-grand-prix",
+   "num": 52,
+   "title": "Doc 52 - Infringement - Car 30 - Leaving the track multiple times",
+   "subject": "Infringement - Car 30 - Leaving the track multiple times",
+   "category": "stewards",
+   "url": "https://www.fia.com/system/files/decision-document/2026_abu_dhabi_grand_prix_-_infringement_-_car_30_-_leaving_the_track_multiple_times.pdf",
+   "published": "2026-12-06T15:40",
+   "recalled": false,
+   "cars": [
+    30
+   ],
+   "type": "Infringement",
+   "details": {
+    "no_driver": "30 - Liam Lawson",
+    "competitor": "Visa Cash App Racing Bulls F1 Team",
+    "time": "18:03",
+    "session": "Race",
+    "fact": "Car 30 left the track four times without a justifiable reason.",
+    "infringement": "Breach of Article B1.8.6 of the FIA F1 Regulations.",
+    "decision": "5 second time penalty.",
+    "reason": "The Stewards reviewed video evidence. After leaving the track on the third occasion the driver was shown the Black and White flag, and in accordance with the penalty guidelines, leaving the track without a justifiable reason the fourth time incurs a 5 second penalty.",
+    "from": "The Stewards",
+    "drivers": [
+     {
+      "car": 30,
+      "name": "Liam Lawson"
+     }
+    ],
+    "refs": [
+     52
+    ],
+    "tags": [
+     "5s time penalty"
+    ],
+    "outcome": "penalty"
+   },
+   "published_local": "2026-12-06T18:40"
+  },
+  {
+   "event": "Abu Dhabi Grand Prix",
+   "event_slug": "abu-dhabi-grand-prix",
+   "num": 51,
+   "title": "Doc 51 - Decision - Car 6 - Alleged leaving the track and gaining an advantage",
+   "subject": "Decision - Car 6 - Alleged leaving the track and gaining an advantage",
+   "category": "stewards",
+   "url": "https://www.fia.com/system/files/decision-document/2026_abu_dhabi_grand_prix_-_decision_-_car_6_-_alleged_leaving_the_track_and_gaining_an_advantage.pdf",
+   "published": "2026-12-06T15:17",
+   "recalled": false,
+   "cars": [
+    6
+   ],
+   "type": "Decision",
+   "details": {
+    "no_driver": "6 - Isack Hadjar",
+    "competitor": "Oracle Red Bull Racing",
+    "time": "17:39",
+    "session": "Race",
+    "fact": "Car 6 left the track at turn 7 and allegedly gained a lasting advantage",
+    "infringement": "Alleged breach of Article B1.8.6 of the FIA F1 Regulations.",
+    "decision": "No further action.",
+    "reason": "The Stewards reviewed video evidence. Car 6, when defending position against Car 63, left the track and retained position. However within one lap Car 6 gave the position back, therefore no further action was deemed to be necessary.",
+    "from": "The Stewards",
+    "drivers": [
+     {
+      "car": 6,
+      "name": "Isack Hadjar"
+     }
+    ],
+    "refs": [
+     51
+    ],
+    "tags": [
+     "No further action"
+    ],
+    "outcome": "nfa"
+   },
+   "published_local": "2026-12-06T18:17"
+  },
+  {
+   "event": "Abu Dhabi Grand Prix",
+   "event_slug": "abu-dhabi-grand-prix",
+   "num": 50,
+   "title": "Doc 50 - Infringement - Car 18 - Leaving the track multiple times",
+   "subject": "Infringement - Car 18 - Leaving the track multiple times",
+   "category": "stewards",
+   "url": "https://www.fia.com/system/files/decision-document/2026_abu_dhabi_grand_prix_-_infringement_-_car_18_-_leaving_the_track_multiple_times.pdf",
+   "published": "2026-12-06T15:17",
+   "recalled": false,
+   "cars": [
+    18
+   ],
+   "type": "Infringement",
+   "details": {
+    "no_driver": "18 - Lance Stroll",
+    "competitor": "Aston Martin Aramco F1 Team",
+    "time": "17:31",
+    "session": "Race",
+    "fact": "Car 18 left the track four times without a justifiable reason.",
+    "infringement": "Breach of Article B1.8.6 of the FIA F1 Regulations.",
+    "decision": "5 second time penalty.",
+    "reason": "The Stewards reviewed video evidence. After leaving the track on the third occasion the driver was shown the Black and White flag, and in accordance with the penalty guidelines, leaving the track without a justifiable reason the fourth time incurs a 5 second penalty.",
+    "from": "The Stewards",
+    "drivers": [
+     {
+      "car": 18,
+      "name": "Lance Stroll"
+     }
+    ],
+    "refs": [
+     50
+    ],
+    "tags": [
+     "5s time penalty"
+    ],
+    "outcome": "penalty"
+   },
+   "published_local": "2026-12-06T18:17"
+  },
+  {
+   "event": "Abu Dhabi Grand Prix",
+   "event_slug": "abu-dhabi-grand-prix",
+   "num": 49,
+   "title": "Doc 49 - Infringement - Car 10 - Causing a collision with Car 41",
+   "subject": "Infringement - Car 10 - Causing a collision with Car 41",
+   "category": "stewards",
+   "url": "https://www.fia.com/system/files/decision-document/2026_abu_dhabi_grand_prix_-_infringement_-_car_10_-_causing_a_collision_with_car_41.pdf",
+   "published": "2026-12-06T14:40",
+   "recalled": false,
+   "cars": [
+    10,
+    41
+   ],
+   "type": "Infringement",
+   "details": {
+    "no_driver": "10 - Pierre Gasly",
+    "competitor": "BWT Alpine F1 Team",
+    "time": "17:04",
+    "session": "Race",
+    "fact": "Car 10 made contact with Car 41 in turn 7",
+    "infringement": "Breach of Appendix L, Chapter IV, Article 2 d) of the FIA International Sporting Code.",
+    "decision": "5 second time penalty.",
+    "reason": "The Stewards reviewed video evidence. Car 10 left the track at the entry to turn 6, and consequently rejoined then shortly after collided with Car 41 at turn 7. In mitgation,as this was early in the first lap, with a group of cars in the chicane at the time, the usual penalty of 10 seconds is reduced to 5 seconds.",
+    "from": "The Stewards",
+    "drivers": [
+     {
+      "car": 10,
+      "name": "Pierre Gasly"
+     }
+    ],
+    "refs": [
+     49
+    ],
+    "tags": [
+     "5s time penalty"
+    ],
+    "outcome": "penalty"
+   },
+   "published_local": "2026-12-06T17:40"
+  },
+  {
+   "event": "Abu Dhabi Grand Prix",
+   "event_slug": "abu-dhabi-grand-prix",
    "num": 41,
    "title": "Doc 41 - Infringement - Qualifying Deleted Lap Times",
    "subject": "Infringement - Qualifying Deleted Lap Times",

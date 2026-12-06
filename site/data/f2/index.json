@@ -800,11 +800,11 @@
    "slug": "yas-island",
    "name": "Yas Island",
    "fia_url": "https://www.fia.com/documents/championships/formula-2-championship-44/season/season-2026-2072/event/Yas%20Island",
-   "doc_count": 54,
+   "doc_count": 75,
    "first_published": "2026-12-03T07:16",
-   "last_published": "2026-12-06T09:15",
+   "last_published": "2026-12-06T16:45",
    "first_local": "2026-12-03T10:16",
-   "last_local": "2026-12-06T12:15",
+   "last_local": "2026-12-06T19:45",
    "utc_offset_min": 240,
    "tz_source": "pdf",
    "sessions": [
@@ -847,9 +847,9 @@
     "lon": 54.6031
    },
    "counts": {
-    "results": 10,
-    "stewards": 32,
-    "technical": 4,
+    "results": 14,
+    "stewards": 45,
+    "technical": 8,
     "race_director": 4,
     "admin": 4
    },
@@ -962,7 +962,7 @@
    "team": "AIX Racing"
   },
   "22": {
-   "name": "Nico Varrone",
+   "name": "Ugo Ugochukwu",
    "team": "Van Amersfoort Racing"
   },
   "23": {

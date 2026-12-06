@@ -16584,6 +16584,394 @@
   {
    "event": "Yas Island",
    "event_slug": "yas-island",
+   "num": 72,
+   "title": "Doc 72 - INFRINGEMENT - Car 22 - technical non conformity - height of front wing end plates",
+   "subject": "INFRINGEMENT - Car 22 - technical non conformity - height of front wing end plates",
+   "category": "stewards",
+   "url": "https://www.fia.com/system/files/decision-document/2026_yas_marina_event_-_infringement_-_car_22_-_technical_non_conformity_-_height_of_front_wing_end_plates.pdf",
+   "published": "2026-12-06T16:21",
+   "recalled": false,
+   "cars": [
+    22
+   ],
+   "type": "Infringement",
+   "details": {
+    "no_driver": "22 - Ugo Ugochukwu",
+    "competitor": "Van Amersfoort Racing",
+    "time": "17:16",
+    "session": "Race 2",
+    "fact": "Post race scrutineering found the height of the left and right front wing end plates of Car 22 were below the required minimum height.",
+    "infringement": "Breach of Article 3.4.1 a of the FIA Formula 2 Technical Regulations.",
+    "decision": "Disqualification of Car 22 from the Classification of Race 2. All cars originally classified behind Car 22 are moved up one place in the Race classification. All lap times set by Car 22 during the Race are deleted.",
+    "reason": "The Stewards, having received a report from the Technical Delegate (Document 64), summoned (Document 66) and heard the representatives of the Competitor and the Technical Delegate. The Driver chose not to attend the hearing. The Technical Delegate reported that, following Race 2, the left and right front wing endplates of Car 22 were found to be below the required minimum height. After the 5 mm tolerance specified under Article 3.4.2 (a) of the FIA Formula 2 Technical Regulations had been taken into account, the left front wing endplate measured up to 1 mm below the minimum height and the right front wing endplate measured up to 2 mm below the minimum height. The Competitor submitted that, during the Race, debris from Car 16, which had suffered a catastrophic mechanical failure, had been left on the track and that Car 22 had subsequently driven over this debris. In support of its submission, the Competitor presented telemetry data showing a spike in the G-forces experienced by Car 22 at the time of the alleged impact. The Stewards also reviewed video evidence and established that Car 22 had indeed driven over the debris. The Competitor further submitted that the impact had caused damage to a reference point on Car 22 used during the dimensional checks on the scrutineering platform. The competitor provided photographic evidence that he asserted showed this damage. The Competitor argued that the resulting reduction in height at this reference point was accentuated at the location of the front wing endplates when the car was placed on the scrutineering platform, thereby causing the measured technical non-conformity. As Article 3.4.1(a) provides that compliance is assessed on the scrutineering platform, any damage to the reference point does not bear on whether the car complied; it goes only to the cause of the non-conformity. Article 11.7.3 of the FIA International Sporting Code provides that, where the regulations place the burden of proof on the person alleged to have committed a breach to establish specified facts or circumstances, that person must satisfy the Stewards, on the balance of probability, that the fact asserted is more likely than not to be true. Under Article 1.4 of the Technical Regulations, the car must comply with the FIA Formula 2 Technical Regulations in their entirety at all times during a Competition, and under Article 1.8 it is the duty of the Competitor to satisfy the Technical Delegate and the Stewards that its car so complies. The longstanding jurisprudence of the FIA International Court of Appeal (the “ICA”) holds that a breach of the Technical Regulations must lead to disqualification unless the Competitor has committed no fault, whether intentionally or through negligence, and the non-conformity is the result of exceptional circumstances. These two conditions are cumulative, and exceptional circumstances are admitted only under very limited criteria. Having considered the technical findings, the Stewards were comfortably satisfied that the front wing endplates of Car 22 were below the minimum permitted height after the applicable tolerance had been taken into account. The Competitor also admitted this fact. The burden therefore rested upon the Competitor to establish, on the balance of probability, that the car was compliant before the impact and that striking the debris caused the technical non-conformity. Whilst the Stewards accepted the evidence presented by the Competitor establishing that Car 22 had driven over the debris, the question remained as to whether this impact had caused the measured non-conformity. The Stewards specifically asked the Technical Delegate whether, on the balance of probability, the impact with the debris could be considered the cause of the damage alleged to have resulted in the technical non-conformity. The Technical Delegate stated that, whilst such an outcome was possible, he considered it unlikely and assessed the probability of the impact having caused the technical non-conformity to be very low. The Stewards also asked the Technical Delegate if he could confirm that there was damage to the reference point on the Car 22 and if the photographic evidence and visual inspection established such. The Technical Delegate responded that he could not confirm that there was indeed damage nor that if there was damage what might have caused it. Having considered all the evidence presented, including the telemetry data, the photographic and video evidence, the Competitor's explanation and the technical assessment of the Technical Delegate, the Stewards determined that the Competitor had not established, on the balance of probability, that the impact with the debris caused the technical non-conformity. For these reasons, the Stewards find that Car 22 was in breach of Article 3.4.1(a), read in conjunction with Article 3.4.2(a), of the 2026 FIA Formula 2 Championship Technical Regulations and impose the penalty of disqualification, consistent with the long-standing jurisprudence of the ICA.",
+    "from": "The Stewards",
+    "drivers": [
+     {
+      "car": 22,
+      "name": "Ugo Ugochukwu"
+     }
+    ],
+    "refs": [
+     64,
+     66,
+     72
+    ],
+    "tags": [
+     "Disqualified",
+     "Lap time deleted"
+    ],
+    "outcome": "penalty"
+   },
+   "related": [
+    64,
+    66
+   ],
+   "published_local": "2026-12-06T19:21"
+  },
+  {
+   "event": "Yas Island",
+   "event_slug": "yas-island",
+   "num": 70,
+   "title": "Doc 70 - INFRINGEMENT - Car 7 - failure to nominate front brake discs",
+   "subject": "INFRINGEMENT - Car 7 - failure to nominate front brake discs",
+   "category": "stewards",
+   "url": "https://www.fia.com/system/files/decision-document/2026_yas_marina_event_-_infringement_-_car_7_-_failure_to_nominate_front_brake_discs_0.pdf",
+   "published": "2026-12-06T16:14",
+   "recalled": false,
+   "cars": [
+    7
+   ],
+   "type": "Infringement",
+   "details": {
+    "no_driver": "7 - Dino Beganovic",
+    "competitor": "DAMS Lucas Oil",
+    "time": "17:59",
+    "session": "Race 2",
+    "fact": "The Competitor of Car 7 failed to nominate the front brake discs as required by Article 24.18 (a) of the FIA F2 Sporting Regulations.",
+    "infringement": "Breach of Article 24.18 a of the FIA Formula 2 Sporting Regulations.",
+    "decision": "A fine of 7000 Euros (being 2 x 3500 Euros) to be paid by the Competitor. In accordance with Article 12.8.1 of the ISC, fines shall be paid within forty‐eight hours of their notification by means of bank transfer to the FIA. The Competitor must immediately nominate the two brake discs used in Race 2. In addition, two brake discs are removed from their total allocation for the 2026 F2 season, in accordance with Article 28.14 c of the FIA F2 Sporting Regulations.",
+    "reason": "The Stewards summoned (Document 67) and heard the Team Representative. They examined the report (Document 65) from the Technical Delegate. The Team did not dispute the Technical Delegate’s report that Car 7 used brake discs that were not properly nominated for the car as required by Article 24.18a) of the Formula 2 Sporting Regulations. The Team explained that this was an administrative error on their part. Stewards determined that Car 7 gained no Sporting Advantage during the race due to the error. The Stewards accept that administrative errors can occur but determine that an infringement exist nevertheless. Under the circumstances, the Stewards impose a fine of 7,000 Euro on the team and decide to reduce by two the number of brake disks available for the rest of the season (from 38 to 36 total) in accordance to Article 28.14. c) of the Formula 2 Sporting Regulations. The Stewards also mandate the team to declare the two discs used during the race (brake disc number: G4869 & G4870: G5028 & G5029).",
+    "from": "The Stewards",
+    "drivers": [
+     {
+      "car": 7,
+      "name": "Dino Beganovic"
+     }
+    ],
+    "refs": [
+     65,
+     67,
+     68,
+     70
+    ],
+    "tags": [
+     "Fine"
+    ],
+    "outcome": "penalty",
+    "fine_eur": 7000
+   },
+   "related": [
+    65,
+    67,
+    68
+   ],
+   "published_local": "2026-12-06T19:14"
+  },
+  {
+   "event": "Yas Island",
+   "event_slug": "yas-island",
+   "num": 68,
+   "title": "Doc 68 - INFRINGEMENT - Car 7 - failure to nominate front brake discs",
+   "subject": "INFRINGEMENT - Car 7 - failure to nominate front brake discs",
+   "category": "stewards",
+   "url": null,
+   "published": "2026-12-06T16:15",
+   "recalled": true,
+   "cars": [
+    7
+   ],
+   "type": "Infringement",
+   "related": [
+    70
+   ],
+   "published_local": "2026-12-06T19:15"
+  },
+  {
+   "event": "Yas Island",
+   "event_slug": "yas-island",
+   "num": 63,
+   "title": "Doc 63 - INFRINGEMENT - F2 Race 2 - T16 track limit violations",
+   "subject": "INFRINGEMENT - F2 Race 2 - T16 track limit violations",
+   "category": "stewards",
+   "url": "https://www.fia.com/system/files/decision-document/2026_yas_marina_event_-_infringement_-_f2_race_2_-_t16_track_limit_violations.pdf",
+   "published": "2026-12-06T14:06",
+   "recalled": false,
+   "cars": [],
+   "type": "Infringement",
+   "details": {
+    "session": "Race 2",
+    "fact": "The car below did not use the track at Turn 16.",
+    "decision": "Deletion of the lap time shown in accordance with Article 12.4.1.e of the FIA International Sporting Code - lap and next lap.",
+    "reason": "The Stewards received timing information from the Race Director. The cars left the track. The penalty was applied in accordance with Article 12.4.1.e of the FIA International Sporting Code as advised by the item 17.2 of the Race Director’s Competition Notes.",
+    "from": "The Stewards",
+    "infringement": "Breach of Appendix L, Chapter IV, Article 2c of the FIA International Sporting Code and Article 27.3 of the FIA F2 Sporting Regulations.",
+    "table_rows": {
+     "11": 1
+    },
+    "drivers": [
+     {
+      "car": 11,
+      "name": "Nicola Lacorte"
+     }
+    ],
+    "refs": [
+     63
+    ],
+    "tags": [
+     "Lap time deleted"
+    ],
+    "outcome": "deleted"
+   },
+   "published_local": "2026-12-06T17:06"
+  },
+  {
+   "event": "Yas Island",
+   "event_slug": "yas-island",
+   "num": 62,
+   "title": "Doc 62 - INFRINGEMENT - F2 Race 2 track limit violations",
+   "subject": "INFRINGEMENT - F2 Race 2 track limit violations",
+   "category": "stewards",
+   "url": "https://www.fia.com/system/files/decision-document/2026_yas_marina_event_-_infringement_-_f2_race_2_track_limit_violations.pdf",
+   "published": "2026-12-06T14:03",
+   "recalled": false,
+   "cars": [],
+   "type": "Infringement",
+   "details": {
+    "session": "Race 2",
+    "fact": "The cars below did not use the track at the turns detailed below. Incident       Lap",
+    "decision": "Deletion of the lap times shown in accordance with Article 12.4.1.e of the FIA International Sporting Code.",
+    "reason": "The Stewards received timing information from the Race Director. The cars left the track. The penalty was applied in accordance with Article 12.4.1.e of the FIA International Sporting Code as advised by the item 17.2 of the Race Director’s Competition Notes.",
+    "from": "The Stewards",
+    "infringement": "Breach of Appendix L, Chapter IV, Article 2c of the FIA International Sporting Code and Article 27.3 of the FIA F2 Sporting Regulations.",
+    "table_rows": {
+     "4": 4,
+     "9": 5,
+     "5": 3,
+     "15": 6,
+     "17": 2,
+     "7": 1,
+     "25": 2,
+     "8": 2,
+     "16": 2,
+     "21": 1,
+     "11": 3,
+     "2": 1,
+     "3": 1,
+     "24": 1,
+     "23": 2,
+     "1": 3
+    },
+    "drivers": [
+     {
+      "car": 4,
+      "name": "Roman Bilinski"
+     },
+     {
+      "car": 9,
+      "name": "Gabriele Mini"
+     },
+     {
+      "car": 5,
+      "name": "Noel Leon"
+     },
+     {
+      "car": 15,
+      "name": "Alexander Dunne"
+     },
+     {
+      "car": 17,
+      "name": "Tasanapol Inthraphuvasak"
+     },
+     {
+      "car": 7,
+      "name": "Dino Beganovic"
+     },
+     {
+      "car": 25,
+      "name": "John Bennett"
+     },
+     {
+      "car": 8,
+      "name": "Sebastian Montoya"
+     },
+     {
+      "car": 16,
+      "name": "Tuukka Taponen"
+     },
+     {
+      "car": 21,
+      "name": "Nicolas Pino"
+     },
+     {
+      "car": 11,
+      "name": "Nicola Lacorte"
+     },
+     {
+      "car": 2,
+      "name": "Joshua Durksen"
+     },
+     {
+      "car": 3,
+      "name": "Ritomo Miyata"
+     },
+     {
+      "car": 24,
+      "name": "Laurens Van Hoepen"
+     },
+     {
+      "car": 23,
+      "name": "Rafael Villagomez"
+     },
+     {
+      "car": 1,
+      "name": "Freddie Slater"
+     }
+    ],
+    "refs": [
+     62
+    ],
+    "tags": [
+     "Lap time deleted"
+    ],
+    "outcome": "deleted"
+   },
+   "published_local": "2026-12-06T17:03"
+  },
+  {
+   "event": "Yas Island",
+   "event_slug": "yas-island",
+   "num": 61,
+   "title": "Doc 61 - INFRINGEMENT - Car 1 - erratic driving",
+   "subject": "INFRINGEMENT - Car 1 - erratic driving",
+   "category": "stewards",
+   "url": "https://www.fia.com/system/files/decision-document/2026_yas_marina_event_-_infringement_-_car_1_-_erratic_driving.pdf",
+   "published": "2026-12-06T13:57",
+   "recalled": false,
+   "cars": [
+    1
+   ],
+   "type": "Infringement",
+   "details": {
+    "no_driver": "1 - Freddie Slater",
+    "competitor": "Invicta Racing",
+    "time": "13:27",
+    "session": "Race 2",
+    "fact": "Car 1 (Slater) drove erratically whilst behind the Safety Car, with Car 15 (Dunne) and 22 (Ugochukwu) behind Car 1.",
+    "infringement": "Breach of Appendix L, Chapter IV, Article 2 (e) of the FIA International Sporting Code and Article 40.5 of the FIA F2 Sporting Regulations.",
+    "decision": "Reprimand given to the Driver of Car 1. This is his first Driving Reprimand of the 2026 Season.",
+    "reason": "The Stewards summoned (Document 58) and heard the Driver of Car 1 (Slater) and the team representative. The Stewards determined that, whilst behind the Safety Car, the Driver of Car 1 reduced his speed excessively on the approach to Turn 9, resulting in a speed differential in excess of 70 km/h relative to the two following cars, Cars 15 and 22.The reduction in speed was sufficiently sudden and unexpected that the Drivers of both following cars were required to take evasive action to avoid a collision. The Stewards determined that the manner in which Car 1 was driven was erratic and potentially dangerous to other drivers and constituted a breach of the aforementioned regulations. In mitigation, the Stewards considered that the Drivers of the following cars could reasonably have been more alert to the possibility of a reduction in speed, given that they were approaching a braking zone and it was at the point that the lead driver could dictate the speed. Having taken this mitigating circumstance into consideration, the Stewards determined that a lesser penalty than that provided for in the Penalty Guidelines was appropriate and consequently imposed a Driving Reprimand.",
+    "from": "The Stewards",
+    "drivers": [
+     {
+      "car": 1,
+      "name": "Freddie Slater"
+     }
+    ],
+    "refs": [
+     58,
+     61
+    ],
+    "tags": [
+     "Reprimand"
+    ],
+    "outcome": "reprimand"
+   },
+   "related": [
+    58
+   ],
+   "published_local": "2026-12-06T16:57"
+  },
+  {
+   "event": "Yas Island",
+   "event_slug": "yas-island",
+   "num": 60,
+   "title": "Doc 60 - INFRINGEMENT - Car 20 - AIX Racing - pit lane violation",
+   "subject": "INFRINGEMENT - Car 20 - AIX Racing - pit lane violation",
+   "category": "stewards",
+   "url": "https://www.fia.com/system/files/decision-document/2026_yas_marina_event_-_infringement_-_car_20_-_aix_racing_-_pit_lane_violation.pdf",
+   "published": "2026-12-06T13:36",
+   "recalled": false,
+   "cars": [
+    20
+   ],
+   "type": "Infringement",
+   "details": {
+    "competitor": "AIX Racing",
+    "time": "14:25",
+    "session": "Race 2",
+    "fact": "The left rear wheel nut from Car 20 (Fittipaldi) detached and rolled into the fast lane.",
+    "infringement": "Breach of Article 28.14 of the FIA Formula 2 Sporting Regulations.",
+    "decision": "A fine of 500 Euros to be paid by the Competitor. In accordance with Article 12.8.1 of the ISC, fines shall be paid within forty‐eight hours of their notification by means of bank transfer to the FIA",
+    "reason": "The Stewards examined video evidence. The Stewards summoned (Document 57) and heard the team representatives. During the mandatory pit stop for Car 20, the left rear wheel nut became detached and rolled into the fast lane, from which it was removed by a member of team personnel. The team is fined accordingly.",
+    "from": "The Stewards",
+    "refs": [
+     57,
+     60
+    ],
+    "tags": [
+     "Fine"
+    ],
+    "outcome": "penalty",
+    "fine_eur": 500
+   },
+   "related": [
+    57
+   ],
+   "published_local": "2026-12-06T16:36"
+  },
+  {
+   "event": "Yas Island",
+   "event_slug": "yas-island",
+   "num": 59,
+   "title": "Doc 59 - INFRINGEMENT - Car 15 - Exceeded track limits x4",
+   "subject": "INFRINGEMENT - Car 15 - Exceeded track limits x4",
+   "category": "stewards",
+   "url": "https://www.fia.com/system/files/decision-document/2026_yas_marina_event_-_infringement_-_car_15_-_exceeded_track_limits_x4.pdf",
+   "published": "2026-12-06T13:05",
+   "recalled": false,
+   "cars": [
+    15
+   ],
+   "type": "Infringement",
+   "details": {
+    "no_driver": "15 - Alex Dunne",
+    "competitor": "Rodin Motorsport",
+    "time": "14:25",
+    "session": "Race 2",
+    "fact": "Car 15 (Dunne) exceeded track limits on 4 separate occasions.",
+    "infringement": "Breach of Article 27.3 of the FIA Formula 2 Sporting Regulations.",
+    "decision": "Five seconds (5) time penalty in accordance with Article 39.3 (a) of the FIA F2 Sporting Regulations. No driver penalty points are associated with this infringement.",
+    "reason": "The Stewards received a report from the Race Director and reviewed video footage. Having considered the matter extensively, the Stewards determined that Car 15 exceeded track limits on 4 separate occasions and therefore penalised him accordingly.",
+    "from": "The Stewards",
+    "drivers": [
+     {
+      "car": 15,
+      "name": "Alex Dunne"
+     }
+    ],
+    "refs": [
+     59
+    ],
+    "tags": [
+     "5s time penalty"
+    ],
+    "outcome": "penalty"
+   },
+   "published_local": "2026-12-06T16:05"
+  },
+  {
+   "event": "Yas Island",
+   "event_slug": "yas-island",
    "num": 51,
    "title": "Doc 51 - INFRINGEMENT - Race 1 T16 track limits",
    "subject": "INFRINGEMENT - Race 1 T16 track limits",
