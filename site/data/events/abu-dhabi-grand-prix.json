@@ -3,11 +3,11 @@
   "slug": "abu-dhabi-grand-prix",
   "name": "Abu Dhabi Grand Prix",
   "fia_url": "https://www.fia.com/documents/championships/fia-formula-one-world-championship-14/season/season-2026-2072/event/Abu%20Dhabi%20Grand%20Prix",
-  "doc_count": 58,
+  "doc_count": 59,
   "first_published": "2026-12-02T11:01",
-  "last_published": "2026-12-06T17:13",
+  "last_published": "2026-12-06T18:22",
   "first_local": "2026-12-02T14:01",
-  "last_local": "2026-12-06T20:13",
+  "last_local": "2026-12-06T21:22",
   "utc_offset_min": 240,
   "tz_source": "pdf",
   "sessions": [
@@ -58,8 +58,8 @@
    "lon": 54.6031
   },
   "counts": {
+   "stewards": 26,
    "technical": 11,
-   "stewards": 25,
    "results": 8,
    "race_director": 11,
    "admin": 3
@@ -67,6 +67,50 @@
  },
  "season": "Season 2026",
  "documents": [
+  {
+   "num": 60,
+   "title": "Doc 60 - Decision - Car 51 - Alleged failing to follow Race Directors Instructions - Practice Starts",
+   "subject": "Decision - Car 51 - Alleged failing to follow Race Directors Instructions - Practice Starts",
+   "category": "stewards",
+   "url": "https://www.fia.com/system/files/decision-document/2026_abu_dhabi_grand_prix_-_decision_-_car_51_-_alleged_failing_to_follow_race_directors_instructions_-_practice_starts.pdf",
+   "published": "2026-12-06T18:22",
+   "recalled": false,
+   "cars": [
+    51
+   ],
+   "type": "Decision",
+   "details": {
+    "no_driver": "51 - Rafael Camara",
+    "competitor": "TGR Haas F1 Team",
+    "time": "16:24",
+    "session": "Reconnaissance Laps",
+    "fact": "Car 51 crossed the white line at the Pit Exit Road during the reconnaissance laps.",
+    "infringement": "Alleged Breach of Article 12.2.1.i of the FIA International Sporting Code and non- compliance with Race Director’s Event Note (item 8.1, document 31).",
+    "decision": "No further action.",
+    "reason": "The Stewards reviewed the available video and telemetry evidence. Car 51 initially intended to perform a practice start during the reconnaissance laps but aborted the attempt at the last moment following an instruction from the Team. The Driver was then instructed by the Team to cross the white line separating the Pit Exit Road from the track. The video and telemetry evidence confirmed that Car 51 did not perform a practice start. Although the Driver crossed the white line, this was consistent with the procedure set out in Item 6.2 of the Race Director’s Competition Notes for cars not performing a practice start. The Stewards therefore determined that no infringement had occurred and decided to take no further action.",
+    "from": "The Stewards",
+    "drivers": [
+     {
+      "car": 51,
+      "name": "Rafael Camara"
+     }
+    ],
+    "refs": [
+     31,
+     55,
+     60
+    ],
+    "tags": [
+     "No further action"
+    ],
+    "outcome": "nfa"
+   },
+   "related": [
+    31,
+    55
+   ],
+   "published_local": "2026-12-06T21:22"
+  },
   {
    "num": 59,
    "title": "Doc 59 - Race Scrutineering",
@@ -177,7 +221,8 @@
     ]
    },
    "related": [
-    31
+    31,
+    60
    ],
    "published_local": "2026-12-06T18:40"
   },
@@ -842,7 +887,8 @@
    "cars": [],
    "related": [
     40,
-    55
+    55,
+    60
    ],
    "published_local": "2026-12-05T12:37"
   },
