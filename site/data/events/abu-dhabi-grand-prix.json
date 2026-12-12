@@ -3,11 +3,11 @@
   "slug": "abu-dhabi-grand-prix",
   "name": "Abu Dhabi Grand Prix",
   "fia_url": "https://www.fia.com/documents/championships/fia-formula-one-world-championship-14/season/season-2026-2072/event/Abu%20Dhabi%20Grand%20Prix",
-  "doc_count": 65,
+  "doc_count": 66,
   "first_published": "2026-12-02T11:01",
-  "last_published": "2026-12-09T11:45",
+  "last_published": "2026-12-12T09:15",
   "first_local": "2026-12-02T14:01",
-  "last_local": "2026-12-09T14:45",
+  "last_local": "2026-12-12T12:15",
   "utc_offset_min": 240,
   "tz_source": "pdf",
   "sessions": [
@@ -58,7 +58,7 @@
    "lon": 54.6031
   },
   "counts": {
-   "stewards": 30,
+   "stewards": 31,
    "results": 10,
    "technical": 11,
    "race_director": 11,
@@ -67,6 +67,35 @@
  },
  "season": "Season 2026",
  "documents": [
+  {
+   "num": 67,
+   "title": "DOC 67 - Decision - McLaren Right of Review (Document 62)",
+   "subject": "Decision - McLaren Right of Review (Document 62)",
+   "category": "stewards",
+   "url": "https://www.fia.com/system/files/documents/doc_67_-_2026_abu_dhai_grand_prix_-_decision_-_mclaren_right_of_review_document_62.pdf",
+   "published": "2026-12-12T09:15",
+   "recalled": false,
+   "cars": [],
+   "type": "Decision",
+   "details": {
+    "decision": "1: The petition of review is admissible.",
+    "reason": ": 5. Article 14.4.2 of the Code does not specify which time zone should apply in relation to the determination of the date that the petition is “brought”. 6. McLaren stated that the appropriate time zone to apply was Central European Time, and that the petition was lodged in time, there being no requirement to lodge “four clear days” prior to the date of the prize-giving, and that the number four was not “less than four” therefore it was only within a three day period prior, that a petition could not be lodged. 7. The argument presented by RBR was also detailed, submitted in advance of the hearing. 8. RBR submitted that the four calendar days referred to in the regulations meant that no petition could be lodged on December 11, 10, 9 or 8 (i.e. “four clear days”) and that irrespective of whether China Standard Time or Abu Dhabi Standard time applied, the petition was out of time. 9. The Stewards note that the wording of this part of Article 14.4.2 is historical, and unlike other time limits specified in the Code for protests, appeals and in Article 14.4.1, which refer to “hours”, in this case the limit is specified in “Calendar Days”. 10. The Stewards also note that the reference to “less than four days” could imply “three, two, one or zero days” and therefore there may be an argument that the petition was lodged within time. 11. Further, McLaren noted the contents of Article A9.4.5k of the Formula 1 Regulations which state “an expression of time refers to Central European Standard Time”. 12. Noting previous decisions of the FIA International Court of Appeal on the importance of “sporting fairness” and noting the emphasis placed on “fairness” within the FIA’s Statutes and Regulations, and in view of the manner in which Article 14.4.2 is worded, the Stewards have determined that they are not comfortably satisfied in refusing to admit the petition, hence in the best interests of sporting fairness, it is determined to be admissible. 13. However, it is stressed that this should not be taken in any way to be a precedent on future matters of admissibility.",
+    "from": "The Stewards",
+    "competitor": "McLaren Mastercard F1 Team",
+    "refs": [
+     62,
+     65,
+     67
+    ],
+    "tags": [],
+    "outcome": "other"
+   },
+   "related": [
+    62,
+    65
+   ],
+   "published_local": "2026-12-12T12:15"
+  },
   {
    "num": 66,
    "title": "DOC 66 -Summons - FIA - Right of Review (Document 62)",
@@ -113,7 +142,8 @@
     ]
    },
    "related": [
-    62
+    62,
+    67
    ],
    "published_local": "2026-12-09T14:30"
   },
@@ -179,7 +209,8 @@
    "related": [
     57,
     65,
-    66
+    66,
+    67
    ],
    "published_local": "2026-12-06T21:35"
   },
